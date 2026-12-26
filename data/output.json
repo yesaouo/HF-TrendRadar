@@ -1,6 +1,47 @@
 {
-  "created_at": "2026-12-25T21:09:51.842476+00:00",
+  "created_at": "2026-12-26T19:58:53.208119+00:00",
   "downloads": [
+    {
+      "_id": "69b2bde899b45e116cbdf862",
+      "id": "pjpjq/blofin-oi-data",
+      "author": "pjpjq",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-05-01T18:35:28+00:00",
+      "likes": 2,
+      "private": false,
+      "sha": "2b6a7585c834e4bf9d2e8bc8b42a37dfdd9cf377",
+      "downloads": 6185256,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-03-12T13:21:44+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "636a1b69f2f9ec4289c4c19e",
+      "id": "hf-doc-build/doc-build-dev",
+      "author": "hf-doc-build",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-04-20T08:59:22+00:00",
+      "likes": 18,
+      "private": false,
+      "sha": "494fce0367580237ed1073a60ac801abb072f521",
+      "description": "This is a dataset which contains the docs from all the PRs that are updating one of the docs from https://huggingface.co/docs.\nIt is automatically updated by this github action from the doc-buider repo. \n",
+      "downloads": 5892533,
+      "tags": [
+        "license:mit",
+        "region:us",
+        "documentation"
+      ],
+      "createdAt": "2022-11-08T09:03:37+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
     {
       "_id": "675d7e29e24babdf1842d270",
       "id": "m-a-p/FineFineWeb",
@@ -8,11 +49,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2024-12-19T11:34:03+00:00",
-      "likes": 173,
+      "likes": 180,
       "private": false,
       "sha": "7fd92dc825a75cbff271a5a52eea0eda91a2c112",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tFineFineWeb: A Comprehensive Study on Fine-Grained Domain Web Corpus\n\t\n\narXiv: Coming Soon\nProject Page: Coming Soon\nBlog: Coming Soon\n\n\t\n\t\t\n\t\n\t\n\t\tData Statistics\n\t\n\n\n\t\n\t\t\nDomain (#tokens/#samples)\nIteration 1 Tokens\nIteration 2 Tokens\nIteration 3 Tokens\nTotal Tokens\nIteration 1 Count\nIteration 2 Count\nIteration 3 Count\nTotal Count\n\n\n\t\t\naerospace\n5.77B\n261.63M\n309.33M\n6.34B\n9100000\n688505\n611034\n10399539\n\n\nagronomy\n13.08B\n947.41M\n229.04M\n14.26B\n15752828\n2711790\n649404\n19114022… See the full description on the dataset page: https://huggingface.co/datasets/m-a-p/FineFineWeb.",
-      "downloads": 5695203,
+      "downloads": 5858912,
       "tags": [
         "task_categories:text-classification",
         "task_categories:text-generation",
@@ -118,69 +159,22 @@
       ]
     },
     {
-      "_id": "69b2bde899b45e116cbdf862",
-      "id": "pjpjq/blofin-oi-data",
-      "author": "pjpjq",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-05-01T18:35:28+00:00",
-      "likes": 2,
-      "private": false,
-      "sha": "2b6a7585c834e4bf9d2e8bc8b42a37dfdd9cf377",
-      "downloads": 5685947,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-03-12T13:21:44+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "636a1b69f2f9ec4289c4c19e",
-      "id": "hf-doc-build/doc-build-dev",
-      "author": "hf-doc-build",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-04-20T08:59:22+00:00",
-      "likes": 18,
-      "private": false,
-      "sha": "494fce0367580237ed1073a60ac801abb072f521",
-      "description": "This is a dataset which contains the docs from all the PRs that are updating one of the docs from https://huggingface.co/docs.\nIt is automatically updated by this github action from the doc-buider repo. \n",
-      "downloads": 5672715,
-      "tags": [
-        "license:mit",
-        "region:us",
-        "documentation"
-      ],
-      "createdAt": "2022-11-08T09:03:37+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
       "_id": "69b0d60653fc22f5d5d3c07f",
       "id": "agibot-world/AgiBotWorld2026",
       "author": "agibot-world",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-10-24T13:41:37+00:00",
-      "likes": 260,
+      "lastModified": "2026-12-26T19:49:41+00:00",
+      "likes": 263,
       "private": false,
-      "sha": "95b159a10305a0385f369aba5d4b16242526d17b",
+      "sha": "cd3e6c6d687a79b667d5d84824a646661341d364",
       "description": "\n\n\n\t\n\t\t\n\t\n\t\n\t\tAgiBot World 2026\n\t\n\nReal-World Embodied Intelligence Dataset\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nAs robotics research advances into real-world scenarios, the demand for authentic, high-quality data has become increasingly urgent. Following AGIBOT WORLD's \"ImageNet moment,\" we now release the AGIBOT WORLD 2026 dataset. Built upon massive real-world scenes, it systematically spans pivotal research directions in embodied intelligence, designed to power the next generation of… See the full description on the dataset page: https://huggingface.co/datasets/agibot-world/AgiBotWorld2026.",
-      "downloads": 5410875,
+      "downloads": 5419668,
       "tags": [
         "task_categories:robotics",
         "language:en",
         "license:cc-by-nc-sa-4.0",
-        "size_categories:100K<n<1M",
-        "format:imagefolder",
-        "modality:image",
-        "modality:video",
-        "library:datasets",
-        "library:mlcroissant",
-        "library:lerobot",
+        "size_categories:1K<n<10K",
         "region:us",
         "agibot",
         "imitation-learning",
@@ -191,62 +185,8 @@
       ],
       "createdAt": "2026-03-11T02:40:06+00:00",
       "key": "",
-      "viewer_sample_rows": [
-        {
-          "row_idx": 0,
-          "row": {
-            "image": {
-              "src": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/PhysicalReasoning/opensourcev4-20261001/sharegpt/task_100347/02/images/cache/task_100347/ep000000/f000004_top_head.jpg",
-              "height": 400,
-              "width": 640
-            }
-          }
-        },
-        {
-          "row_idx": 1,
-          "row": {
-            "image": {
-              "src": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/PhysicalReasoning/opensourcev4-20261001/sharegpt/task_100347/02/images/cache/task_100347/ep000000/f000034_top_head.jpg",
-              "height": 400,
-              "width": 640
-            }
-          }
-        },
-        {
-          "row_idx": 2,
-          "row": {
-            "image": {
-              "src": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/PhysicalReasoning/opensourcev4-20261001/sharegpt/task_100347/02/images/cache/task_100347/ep000000/f000039_top_head.jpg",
-              "height": 400,
-              "width": 640
-            }
-          }
-        },
-        {
-          "row_idx": 3,
-          "row": {
-            "image": {
-              "src": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/PhysicalReasoning/opensourcev4-20261001/sharegpt/task_100347/02/images/cache/task_100347/ep000000/f000064_top_head.jpg",
-              "height": 400,
-              "width": 640
-            }
-          }
-        },
-        {
-          "row_idx": 4,
-          "row": {
-            "image": {
-              "src": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026/resolve/95b159a10305a0385f369aba5d4b16242526d17b/PhysicalReasoning/opensourcev4-20261001/sharegpt/task_100347/02/images/cache/task_100347/ep000000/f000075_top_head.jpg",
-              "height": 400,
-              "width": 640
-            }
-          }
-        }
-      ],
-      "modalities": [
-        "Image",
-        "Video"
-      ]
+      "viewer_sample_rows": [],
+      "modalities": []
     },
     {
       "_id": "621ffdd236468d709f18200d",
@@ -259,7 +199,7 @@
       "private": false,
       "sha": "b08601e04326c79dfdd32d625aee71d232d685c3",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"wikitext\"\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\n The WikiText language modeling dataset is a collection of over 100 million tokens extracted from the set of verified\n Good and Featured articles on Wikipedia. The dataset is available under the Creative Commons Attribution-ShareAlike License.\nCompared to the preprocessed version of Penn Treebank (PTB), WikiText-2 is over 2 times larger and WikiText-103 is over\n110 times larger. The WikiText dataset also features a far… See the full description on the dataset page: https://huggingface.co/datasets/Salesforce/wikitext.",
-      "downloads": 4494296,
+      "downloads": 4492747,
       "paperswithcode_id": "wikitext-2",
       "tags": [
         "task_categories:text-generation",
@@ -296,12 +236,12 @@
       "author": "linxy",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-12-19T03:23:01+00:00",
-      "likes": 9,
+      "lastModified": "2026-12-26T03:24:37+00:00",
+      "likes": 10,
       "private": false,
-      "sha": "d2babddf1e0c7ccad6722d8464ab89573b9a431c",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tUSDT-M Perpetual Futures (Binance)\n\t\n\nBinance USDT-margined perpetual futures historical data, including OHLCV klines,\nmark / index / premium-index prices, open-interest & long/short ratios, and funding rates.\nAuto-updated daily from the official Binance public data mirror.\n币安 U 本位永续合约 历史数据集，包含 K 线、标记价格、指数价格、溢价指数、持仓量及多空比、资金费率，\n每日从 Binance 官方数据镜像自动更新。\nLast updated on 2026-12-19 02:16:09 UTC\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nData is stored as Parquet in per-symbol subdirectories.\nimport pandas as… See the full description on the dataset page: https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures.",
-      "downloads": 4421903,
+      "sha": "8b26060efaa8d0ffbf39f0ec1d0358af8731e060",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tUSDT-M Perpetual Futures (Binance)\n\t\n\nBinance USDT-margined perpetual futures historical data, including OHLCV klines,\nmark / index / premium-index prices, open-interest & long/short ratios, and funding rates.\nAuto-updated daily from the official Binance public data mirror.\n币安 U 本位永续合约 历史数据集，包含 K 线、标记价格、指数价格、溢价指数、持仓量及多空比、资金费率，\n每日从 Binance 官方数据镜像自动更新。\nLast updated on 2026-12-26 02:16:33 UTC\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nData is stored as Parquet in per-symbol subdirectories.\nimport pandas as… See the full description on the dataset page: https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures.",
+      "downloads": 4441772,
       "tags": [
         "task_categories:time-series-forecasting",
         "language:en",
@@ -330,30 +270,11 @@
       "likes": 5,
       "private": false,
       "sha": "969f75150f5ddc2c52f479ae69c9719bdeb7e561",
-      "downloads": 3665490,
+      "downloads": 3970537,
       "tags": [
         "region:us"
       ],
       "createdAt": "2026-05-05T18:45:31+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6af4258a4d4515274af21b61",
-      "id": "IaLoverSpaghetti/LocaIAinHTML",
-      "author": "IaLoverSpaghetti",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-11-11T08:42:55+00:00",
-      "likes": 8,
-      "private": false,
-      "sha": "df26d77f9a1001b1e863d57574cc2031d611d9db",
-      "downloads": 3661112,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-11-11T08:21:30+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": []
@@ -368,7 +289,7 @@
       "likes": 3,
       "private": false,
       "sha": "719087c2a809279d2716adfb7e044a4bb294149a",
-      "downloads": 3651894,
+      "downloads": 3871831,
       "tags": [
         "region:us"
       ],
@@ -387,7 +308,45 @@
       "likes": 5,
       "private": false,
       "sha": "8e7e4422505a7a1c4f0f9b302800b1de8360078f",
-      "downloads": 3600369,
+      "downloads": 3812578,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-05-02T16:17:50+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6af4258a4d4515274af21b61",
+      "id": "IaLoverSpaghetti/LocaIAinHTML",
+      "author": "IaLoverSpaghetti",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-11-11T08:42:55+00:00",
+      "likes": 8,
+      "private": false,
+      "sha": "df26d77f9a1001b1e863d57574cc2031d611d9db",
+      "downloads": 3621152,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-11-11T08:21:30+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "69f623ae6e6b6a1152dea522",
+      "id": "wegrthj/l36l5h-v654-raw",
+      "author": "wegrthj",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-06-04T22:23:26+00:00",
+      "likes": 3,
+      "private": false,
+      "sha": "a57250c8b312220d6bb219b58c8045163d4b2189",
+      "downloads": 3552102,
       "tags": [
         "region:us"
       ],
@@ -403,11 +362,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2025-02-05T18:44:13+00:00",
-      "likes": 10,
+      "likes": 11,
       "private": false,
       "sha": "b2b7e3766c7b1a39430d44b9dbb96e915c819332",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tTyped Digital Signatures Dataset\n\t\n\nThis comprehensive dataset contains synthetic digital signatures rendered across 30 different Google Fonts, specifically selected for their handwriting and signature-style characteristics. Each font contributes unique stylistic elements, making this dataset ideal for robust signature analysis and font recognition tasks.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Overview\n\t\n\n\nTotal Fonts: 30 different Google Fonts\nImages per Font: 3,000 signatures\nTotal Dataset Size:… See the full description on the dataset page: https://huggingface.co/datasets/Benjy/typed_digital_signatures.",
-      "downloads": 3386402,
+      "downloads": 3487615,
       "tags": [
         "task_categories:image-classification",
         "task_categories:zero-shot-image-classification",
@@ -432,25 +391,6 @@
       ]
     },
     {
-      "_id": "69f623ae6e6b6a1152dea522",
-      "id": "wegrthj/l36l5h-v654-raw",
-      "author": "wegrthj",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-06-04T22:23:26+00:00",
-      "likes": 3,
-      "private": false,
-      "sha": "a57250c8b312220d6bb219b58c8045163d4b2189",
-      "downloads": 3339771,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-05-02T16:17:50+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
       "_id": "69f623aa53a9164999f7f942",
       "id": "wegrthj/kbcpjv-qi9l-data",
       "author": "wegrthj",
@@ -460,11 +400,30 @@
       "likes": 3,
       "private": false,
       "sha": "25acf176b837d6e7f79a9a2082ac074f9db5a618",
-      "downloads": 3107556,
+      "downloads": 3310275,
       "tags": [
         "region:us"
       ],
       "createdAt": "2026-05-02T16:17:46+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "69f623a947a6c2669dfa0b99",
+      "id": "wegrthj/kbcpjv-qi9l-raw",
+      "author": "wegrthj",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-06-04T22:20:15+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "aa9e487de29facba4034463c701b25978b4161f8",
+      "downloads": 3011569,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-05-02T16:17:45+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": []
@@ -480,7 +439,7 @@
       "private": false,
       "sha": "acc6b2fcdec87f28fbc7a6dd8eb06c8e822e811b",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tThis dataset contains images used in the documentation of HuggingFace's libraries.\n\t\n\nHF Team: Please make sure you optimize the assets before uploading them.\nMy favorite tool for this is https://tinypng.com/.\n",
-      "downloads": 3032106,
+      "downloads": 3003918,
       "tags": [
         "license:cc-by-nc-sa-4.0",
         "size_categories:n<1K",
@@ -549,36 +508,17 @@
       ]
     },
     {
-      "_id": "69f623a947a6c2669dfa0b99",
-      "id": "wegrthj/kbcpjv-qi9l-raw",
-      "author": "wegrthj",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-06-04T22:20:15+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "aa9e487de29facba4034463c701b25978b4161f8",
-      "downloads": 2773258,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-05-02T16:17:45+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
       "_id": "645e3fcc43abb116540da202",
       "id": "KakologArchives/KakologArchives",
       "author": "KakologArchives",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-12-25T20:56:46+00:00",
+      "lastModified": "2026-12-26T19:46:39+00:00",
       "likes": 37,
       "private": false,
-      "sha": "f0c2b50ea96b56a097ac261aad4bfdfde4b7a8f7",
+      "sha": "dffb258f2f3aa6ab287552aeffeae390cfe51a44",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tニコニコ実況 過去ログアーカイブ\n\t\n\nニコニコ実況 過去ログアーカイブは、ニコニコ実況 のサービス開始から現在までのすべての過去ログコメントを収集したデータセットです。\n去る2020年12月、ニコニコ実況は ニコニコ生放送内の一公式チャンネルとしてリニューアル されました。これに伴い、2009年11月から運用されてきた旧システムは提供終了となり（事実上のサービス終了）、torne や BRAVIA などの家電への対応が軒並み終了する中、当時の生の声が詰まった約11年分の過去ログも同時に失われることとなってしまいました。\nそこで 5ch の DTV 板の住民が中心となり、旧ニコニコ実況が終了するまでに11年分の全チャンネルの過去ログをアーカイブする計画が立ち上がりました。紆余曲折あり Nekopanda 氏が約11年分のラジオや BS も含めた全チャンネルの過去ログを完璧に取得してくださったおかげで、11年分の過去ログが電子の海に消えていく事態は回避できました。しかし、旧 API が廃止されてしまったため過去ログを API… See the full description on the dataset page: https://huggingface.co/datasets/KakologArchives/KakologArchives.",
-      "downloads": 2750841,
+      "downloads": 2943723,
       "tags": [
         "task_categories:text-classification",
         "language:ja",
@@ -600,7 +540,7 @@
       "likes": 6,
       "private": false,
       "sha": "850959def27fb085d9471b14c2a59d37c93c4126",
-      "downloads": 2712884,
+      "downloads": 2924369,
       "tags": [
         "region:us"
       ],
@@ -619,7 +559,7 @@
       "likes": 5,
       "private": false,
       "sha": "6f07860efa4e1fd66b2375b86d3fe42f895c08f2",
-      "downloads": 2707986,
+      "downloads": 2753086,
       "tags": [
         "size_categories:100K<n<1M",
         "format:parquet",
@@ -819,17 +759,36 @@
       ]
     },
     {
+      "_id": "69f623ad3078959575876b45",
+      "id": "wegrthj/e94fjt-v654-raw",
+      "author": "wegrthj",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-06-04T22:23:25+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "53f568d88b09e9809b059edf42a3e78a75e7b0a8",
+      "downloads": 2731495,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-05-02T16:17:49+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
       "_id": "6a429172c50c64cfb0a54dfb",
       "id": "nvidia/simready-assets",
       "author": "nvidia",
       "disabled": false,
       "gated": false,
       "lastModified": "2026-12-11T21:46:20+00:00",
-      "likes": 2630,
+      "likes": 2771,
       "private": false,
       "sha": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tWelcome to NVIDIA SimReady Assets\n\t\n\nWelcome to NVIDIA's open-source SimReady Assets dataset!\nSimReady Central brings together OEM-curated datasets like this one, helping you discover simulation-ready assets for your projects.\nInterested in contributing? Visit nvidia/simready-central-library and request contributor access through the Community tab.\n",
-      "downloads": 2596552,
+      "downloads": 2620507,
       "tags": [
         "license:cc-by-4.0",
         "region:us",
@@ -841,36 +800,17 @@
       "modalities": []
     },
     {
-      "_id": "69f623ad3078959575876b45",
-      "id": "wegrthj/e94fjt-v654-raw",
-      "author": "wegrthj",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-06-04T22:23:25+00:00",
-      "likes": 1,
-      "private": false,
-      "sha": "53f568d88b09e9809b059edf42a3e78a75e7b0a8",
-      "downloads": 2502744,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-05-02T16:17:49+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
       "_id": "6356b19985da6f13863228bd",
       "id": "hf-doc-build/doc-build",
       "author": "hf-doc-build",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-12-25T09:00:42+00:00",
+      "lastModified": "2026-12-26T13:36:51+00:00",
       "likes": 32,
       "private": false,
-      "sha": "65f9ecc64ccb8421a6c5df87871f821ea9e3c85f",
+      "sha": "1ec7434a5de7457d2546e9f649273ff4d19d23ea",
       "description": "This repo contains all the docs published on https://huggingface.co/docs.\nThe docs are generated with https://github.com/huggingface/doc-builder.\n",
-      "downloads": 2368750,
+      "downloads": 2490278,
       "tags": [
         "license:mit",
         "region:us"
@@ -879,6 +819,50 @@
       "key": "",
       "viewer_sample_rows": [],
       "modalities": []
+    },
+    {
+      "_id": "67e58fa6625f0f6c8447f37c",
+      "id": "tasl-lab/uniocc",
+      "author": "tasl-lab",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2025-08-19T17:57:11+00:00",
+      "likes": 13,
+      "private": false,
+      "sha": "e81775b36e376f591a1145ca054b72fd541a67eb",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tUniOcc: A Unified Benchmark for Occupancy Forecasting and Prediction in Autonomous Driving\n\t\n\n\n\n\n\nPaper | Project Page | Code\n\n\n\nAutonomous Driving researchers, have you ever been bothered by the fact that popular datasets all have their different\nformats, and standardizing them is a pain? Have you ever been frustrated by the difficulty of just understanding\nthe file semantics? This challenge is even worse in the occupancy domain. But, UniOcc is here to help.\n\nUniOcc is a unified… See the full description on the dataset page: https://huggingface.co/datasets/tasl-lab/uniocc.",
+      "downloads": 2337081,
+      "tags": [
+        "task_categories:image-to-3d",
+        "license:mit",
+        "size_categories:100K<n<1M",
+        "format:imagefolder",
+        "modality:3d",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "arxiv:2503.24381",
+        "region:us",
+        "autonomous-driving",
+        "occupancy-prediction",
+        "occupancy-forecasting",
+        "3d",
+        "3d-occupancy",
+        "flow-estimation",
+        "benchmark",
+        "multi-modal",
+        "nuScenes",
+        "Waymo",
+        "CARLA",
+        "OpenCOOD"
+      ],
+      "createdAt": "2025-03-27T17:49:26+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "3D",
+        "Image"
+      ]
     },
     {
       "_id": "67d97c4be2b27852325fd8e2",
@@ -891,7 +875,7 @@
       "private": false,
       "sha": "ea7ac0b68f87da62f1e726771bba0fe74300802f",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tPhysicalAI-Robotics-GR00T-X-Embodiment-Sim\n\t\n\n\nGithub Repo: Isaac GR00T N1\nWe provide a set of datasets used for post-training of GR00T N1. Each dataset is a collection of trajectories from different robot embodiments and tasks.\n\n\t\n\t\t\n\t\n\t\n\t\tCross-embodied bimanual manipulation: 9k trajectories\n\t\n\n\n\t\n\t\t\nDataset Name\n#trajectories\n\n\n\t\t\nbimanual_panda_gripper.Threading\n1000\n\n\nbimanual_panda_hand.LiftTray\n1000\n\n\nbimanual_panda_gripper.ThreePieceAssembly\n1000… See the full description on the dataset page: https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim.",
-      "downloads": 2242331,
+      "downloads": 2281685,
       "tags": [
         "task_categories:robotics",
         "license:cc-by-4.0",
@@ -956,48 +940,53 @@
       ]
     },
     {
-      "_id": "67e58fa6625f0f6c8447f37c",
-      "id": "tasl-lab/uniocc",
-      "author": "tasl-lab",
+      "_id": "6a3d953ee3489523c584cddf",
+      "id": "Falcon79epok/symbion-multi-ohlcv",
+      "author": "Falcon79epok",
       "disabled": false,
       "gated": false,
-      "lastModified": "2025-08-19T17:57:11+00:00",
-      "likes": 13,
+      "lastModified": "2026-12-20T16:33:05+00:00",
+      "likes": 3,
       "private": false,
-      "sha": "e81775b36e376f591a1145ca054b72fd541a67eb",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tUniOcc: A Unified Benchmark for Occupancy Forecasting and Prediction in Autonomous Driving\n\t\n\n\n\n\n\nPaper | Project Page | Code\n\n\n\nAutonomous Driving researchers, have you ever been bothered by the fact that popular datasets all have their different\nformats, and standardizing them is a pain? Have you ever been frustrated by the difficulty of just understanding\nthe file semantics? This challenge is even worse in the occupancy domain. But, UniOcc is here to help.\n\nUniOcc is a unified… See the full description on the dataset page: https://huggingface.co/datasets/tasl-lab/uniocc.",
-      "downloads": 2167522,
+      "sha": "f9f305098f55bcc02170c7e56b3e625e5207ed26",
+      "downloads": 2265693,
       "tags": [
-        "task_categories:image-to-3d",
-        "license:mit",
         "size_categories:100K<n<1M",
-        "format:imagefolder",
-        "modality:3d",
-        "modality:image",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
         "library:datasets",
+        "library:dask",
+        "library:polars",
         "library:mlcroissant",
-        "arxiv:2503.24381",
-        "region:us",
-        "autonomous-driving",
-        "occupancy-prediction",
-        "occupancy-forecasting",
-        "3d",
-        "3d-occupancy",
-        "flow-estimation",
-        "benchmark",
-        "multi-modal",
-        "nuScenes",
-        "Waymo",
-        "CARLA",
-        "OpenCOOD"
+        "region:us"
       ],
-      "createdAt": "2025-03-27T17:49:26+00:00",
+      "createdAt": "2026-06-25T20:53:18+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": [
-        "3D",
-        "Image"
+        "Tabular",
+        "Text"
       ]
+    },
+    {
+      "_id": "69f623ac1072ff2a21b45f84",
+      "id": "wegrthj/e94fjt-qi9l-raw",
+      "author": "wegrthj",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-06-04T22:20:14+00:00",
+      "likes": 8,
+      "private": false,
+      "sha": "47447fb4ab63dddbe73856ef2db71c6e0f7bced2",
+      "downloads": 2159696,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-05-02T16:17:48+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
     },
     {
       "_id": "6a625419fe2cfbf10faf98ec",
@@ -1009,7 +998,7 @@
       "likes": 6,
       "private": false,
       "sha": "3a140a3df8f351b22bb5b9526846f078e738777f",
-      "downloads": 2063450,
+      "downloads": 2067584,
       "tags": [
         "size_categories:n<1K",
         "format:imagefolder",
@@ -1077,34 +1066,23 @@
       ]
     },
     {
-      "_id": "6a3d953ee3489523c584cddf",
-      "id": "Falcon79epok/symbion-multi-ohlcv",
-      "author": "Falcon79epok",
+      "_id": "691cad435bb68b24ef7ba828",
+      "id": "gradio/frontend",
+      "author": "gradio",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-12-20T16:33:05+00:00",
-      "likes": 3,
+      "lastModified": "2026-12-17T22:46:00+00:00",
+      "likes": 6,
       "private": false,
-      "sha": "f9f305098f55bcc02170c7e56b3e625e5207ed26",
-      "downloads": 2056468,
+      "sha": "7ae26e5e1dc758503506d19bfa02fc52505e9fe8",
+      "downloads": 2003081,
       "tags": [
-        "size_categories:100K<n<1M",
-        "format:parquet",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
         "region:us"
       ],
-      "createdAt": "2026-06-25T20:53:18+00:00",
+      "createdAt": "2025-11-18T17:30:43+00:00",
       "key": "",
       "viewer_sample_rows": [],
-      "modalities": [
-        "Tabular",
-        "Text"
-      ]
+      "modalities": []
     },
     {
       "_id": "625552d2b339bb03abe3432d",
@@ -1113,11 +1091,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2026-03-23T10:18:13+00:00",
-      "likes": 2035,
+      "likes": 2037,
       "private": false,
       "sha": "740312add88f781978c0658806c59bc2815b9866",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for GSM8K\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nGSM8K (Grade School Math 8K) is a dataset of 8.5K high quality linguistically diverse grade school math word problems. The dataset was created to support the task of question answering on basic mathematical problems that require multi-step reasoning.\n\nThese problems take between 2 and 8 steps to solve.\nSolutions primarily involve performing a sequence of elementary calculations using basic arithmetic operations (+ − ×÷) to… See the full description on the dataset page: https://huggingface.co/datasets/openai/gsm8k.",
-      "downloads": 2014198,
+      "downloads": 1996713,
       "paperswithcode_id": "gsm8k",
       "tags": [
         "benchmark:official",
@@ -1148,25 +1126,6 @@
       ]
     },
     {
-      "_id": "69f623ac1072ff2a21b45f84",
-      "id": "wegrthj/e94fjt-qi9l-raw",
-      "author": "wegrthj",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-06-04T22:20:14+00:00",
-      "likes": 6,
-      "private": false,
-      "sha": "47447fb4ab63dddbe73856ef2db71c6e0f7bced2",
-      "downloads": 1967249,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-05-02T16:17:48+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
       "_id": "69be6056f46b7dff732d8c53",
       "id": "ksolovev/fine-news",
       "author": "ksolovev",
@@ -1177,7 +1136,7 @@
       "private": false,
       "sha": "7a841090e69f3c58a9e04b0c39213d879af68e8a",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tFine-News\n\t\n\nFine-News is a multilingual corpus of 635,068,343 news documents from the INFINI-NEWS Corpus.\nINFINI-NEWS extracts article text from Common Crawl News web archives.\nFine-News applies language checks, quality filters, and duplicate removal to that text, and stores each retained document with a sampling weight.\nThe corpus covers August 2016 through April 2026, using the month of the web crawl.\n\n\t\n\t\t\n\t\n\t\n\t\tAt a glance\n\t\n\n\n\t\n\t\t\nMeasure\nValue\n\n\n\t\t\nNews documents\n635,068,343… See the full description on the dataset page: https://huggingface.co/datasets/ksolovev/fine-news.",
-      "downloads": 1919645,
+      "downloads": 1952267,
       "tags": [
         "task_categories:text-generation",
         "task_categories:text-classification",
@@ -1269,25 +1228,6 @@
       ]
     },
     {
-      "_id": "691cad435bb68b24ef7ba828",
-      "id": "gradio/frontend",
-      "author": "gradio",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-17T22:46:00+00:00",
-      "likes": 6,
-      "private": false,
-      "sha": "7ae26e5e1dc758503506d19bfa02fc52505e9fe8",
-      "downloads": 1913960,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2025-11-18T17:30:43+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
       "_id": "672c48b2fbdaf22d9d316598",
       "id": "Salesforce/GiftEvalPretrain",
       "author": "Salesforce",
@@ -1298,7 +1238,7 @@
       "private": false,
       "sha": "6830b624de7ed2b3d3e5b85bb6959d81dcc5d874",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tGIFT-Eval Pre-training Datasets\n\t\n\nPretraining dataset aligned with GIFT-Eval that has 71 univariate and 17 multivariate datasets, spanning seven domains and 13 frequencies, totaling 4.5 million time series and 230 billion data points. Notably this collection of data has no leakage issue with the train/test split and can be used to pretrain foundation models that can be fairly evaluated on GIFT-Eval.\n📄 Paper\n🖥️ Code\n📔 Blog Post\n🏎️ Leader Board\n\n\t\n\t\t\n\t\n\t\n\t\tEthical Considerations… See the full description on the dataset page: https://huggingface.co/datasets/Salesforce/GiftEvalPretrain.",
-      "downloads": 1730457,
+      "downloads": 1875731,
       "tags": [
         "task_categories:time-series-forecasting",
         "license:apache-2.0",
@@ -1327,11 +1267,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2026-11-30T03:15:29+00:00",
-      "likes": 10076,
+      "likes": 10077,
       "private": false,
       "sha": "bac07e1fb14ece2b309260a7cafbd22ec32b1921",
       "description": "\n  \n  \n  a.k.a. Awesome ChatGPT Prompts\n\n\nThis is a Dataset Repository mirror of prompts.chat — a social platform for AI prompts.\n\n\t\n\t\t\n\t\n\t\n\t\t📢 Notice\n\t\n\nThis Hugging Face dataset is a mirror. For the latest prompts, features, and community contributions, please visit:\n\n🌐 Website: prompts.chat\n📦 GitHub: github.com/f/awesome-chatgpt-prompts\n\n\n\t\n\t\t\n\t\n\t\n\t\tAbout\n\t\n\nprompts.chat is an open-source platform where users can share, discover, and collect AI prompts from the community. The project can… See the full description on the dataset page: https://huggingface.co/datasets/fka/prompts.chat.",
-      "downloads": 30878,
+      "downloads": 30970,
       "tags": [
         "task_categories:question-answering",
         "task_categories:text-generation",
@@ -1424,11 +1364,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2025-07-11T20:16:53+00:00",
-      "likes": 4019,
+      "likes": 4020,
       "private": false,
       "sha": "9bb295ddab0e05d785b879661af7260fed5140fc",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\t🍷 FineWeb\n\t\n\n\n    \n\n\n\n15 trillion tokens of the finest data the 🌐 web has to offer\n\n\n\t\n\t\t\n\t\n\t\n\t\tWhat is it?\n\t\n\nThe 🍷 FineWeb dataset consists of more than 18.5T tokens (originally 15T tokens) of cleaned and deduplicated english web data from CommonCrawl. The data processing pipeline is optimized for LLM performance and ran on the 🏭 datatrove library, our large scale data processing library. \n🍷 FineWeb was originally meant to be a fully open replication of 🦅 RefinedWeb, with a… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFaceFW/fineweb.",
-      "downloads": 514020,
+      "downloads": 523436,
       "tags": [
         "task_categories:text-generation",
         "language:en",
@@ -1533,11 +1473,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2026-12-11T21:46:20+00:00",
-      "likes": 2630,
+      "likes": 2771,
       "private": false,
       "sha": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tWelcome to NVIDIA SimReady Assets\n\t\n\nWelcome to NVIDIA's open-source SimReady Assets dataset!\nSimReady Central brings together OEM-curated datasets like this one, helping you discover simulation-ready assets for your projects.\nInterested in contributing? Visit nvidia/simready-central-library and request contributor access through the Community tab.\n",
-      "downloads": 2596552,
+      "downloads": 2620507,
       "tags": [
         "license:cc-by-4.0",
         "region:us",
@@ -1555,11 +1495,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2023-05-26T18:47:34+00:00",
-      "likes": 2251,
+      "likes": 2252,
       "private": false,
       "sha": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for HH-RLHF\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nThis repository provides access to two different kinds of data:\n\nHuman preference data about helpfulness and harmlessness from Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback. These data are meant to train preference (or reward) models for subsequent RLHF training. These data are not meant for supervised training of dialogue agents. Training dialogue agents on these data is likely… See the full description on the dataset page: https://huggingface.co/datasets/Anthropic/hh-rlhf.",
-      "downloads": 86260,
+      "downloads": 86822,
       "tags": [
         "license:mit",
         "size_categories:100K<n<1M",
@@ -1623,11 +1563,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2024-01-09T09:40:51+00:00",
-      "likes": 2051,
+      "likes": 2055,
       "private": false,
       "sha": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Wikimedia Wikipedia\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nWikipedia dataset containing cleaned articles of all languages.\nThe dataset is built from the Wikipedia dumps (https://dumps.wikimedia.org/)\nwith one subset per language, each containing a single train split.\nEach example contains the content of one full Wikipedia article with cleaning to strip\nmarkdown and unwanted sections (references, etc.).\nAll language subsets have already been processed for recent dump… See the full description on the dataset page: https://huggingface.co/datasets/wikimedia/wikipedia.",
-      "downloads": 791648,
+      "downloads": 827515,
       "tags": [
         "task_categories:text-generation",
         "task_categories:fill-mask",
@@ -1980,11 +1920,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2026-03-23T10:18:13+00:00",
-      "likes": 2035,
+      "likes": 2037,
       "private": false,
       "sha": "740312add88f781978c0658806c59bc2815b9866",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for GSM8K\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nGSM8K (Grade School Math 8K) is a dataset of 8.5K high quality linguistically diverse grade school math word problems. The dataset was created to support the task of question answering on basic mathematical problems that require multi-step reasoning.\n\nThese problems take between 2 and 8 steps to solve.\nSolutions primarily involve performing a sequence of elementary calculations using basic arithmetic operations (+ − ×÷) to… See the full description on the dataset page: https://huggingface.co/datasets/openai/gsm8k.",
-      "downloads": 2014198,
+      "downloads": 1996713,
       "paperswithcode_id": "gsm8k",
       "tags": [
         "benchmark:official",
@@ -2021,11 +1961,11 @@
       "disabled": false,
       "gated": "auto",
       "lastModified": "2025-09-17T04:58:55+00:00",
-      "likes": 1818,
+      "likes": 1824,
       "private": false,
       "sha": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for ImageNet\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nILSVRC 2012, commonly known as 'ImageNet' is an image dataset organized according to the WordNet hierarchy. Each meaningful concept in WordNet, possibly described by multiple words or word phrases, is called a \"synonym set\" or \"synset\". There are more than 100,000 synsets in WordNet, majority of them are nouns (80,000+). ImageNet aims to provide on average 1000 images to illustrate each synset. Images of each concept are… See the full description on the dataset page: https://huggingface.co/datasets/ILSVRC/imagenet-1k.",
-      "downloads": 94929,
+      "downloads": 93649,
       "paperswithcode_id": "imagenet-1k-1",
       "tags": [
         "task_categories:image-classification",
@@ -2063,11 +2003,11 @@
       "disabled": false,
       "gated": "auto",
       "lastModified": "2026-12-09T01:24:16+00:00",
-      "likes": 1788,
+      "likes": 1791,
       "private": false,
       "sha": "bde0359c8eb260a80b62b7e92efc1ef67347bfb8",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tPHYSICAL AI AUTONOMOUS VEHICLES\n\t\n\n\nThe PhysicalAI-Autonomous-Vehicles dataset provides one of the largest, geographically diverse collections of multi-sensor data empowering AV researchers to build the next generation of Physical AI based end-to-end driving systems. This dataset is ready for commercial/non-commercial AV use per the license agreement.\n\nData Collection Method\n\nAutomatic/Sensor \n\n\nLabeling Method\n\nAutomatic/Sensor \n\n\n\nThis dataset has a total of 1700 hours of driving… See the full description on the dataset page: https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles.",
-      "downloads": 280993,
+      "downloads": 279123,
       "tags": [
         "license:other",
         "region:us"
@@ -2084,11 +2024,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2024-08-12T13:27:26+00:00",
-      "likes": 1769,
+      "likes": 1770,
       "private": false,
       "sha": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
       "description": "Dataset containing synthetically generated (by GPT-3.5 and GPT-4) short stories that only use a small vocabulary.\nDescribed in the following paper: https://arxiv.org/abs/2305.07759. \nThe models referred to in the paper were trained on TinyStories-train.txt  (the file tinystories-valid.txt can be used for validation loss). These models can be found on Huggingface, at roneneldan/TinyStories-1M/3M/8M/28M/33M/1Layer-21M.\nAdditional resources:\ntinystories_all_data.tar.gz - contains a superset of… See the full description on the dataset page: https://huggingface.co/datasets/roneneldan/TinyStories.",
-      "downloads": 406541,
+      "downloads": 400623,
       "tags": [
         "task_categories:text-generation",
         "language:en",
@@ -2148,11 +2088,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2023-05-02T13:21:21+00:00",
-      "likes": 1643,
+      "likes": 1644,
       "private": false,
       "sha": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tOpenAssistant Conversations Dataset (OASST1)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nIn an effort to democratize research on large-scale alignment, we release OpenAssistant \nConversations (OASST1), a human-generated, human-annotated assistant-style conversation \ncorpus consisting of 161,443 messages in 35 different languages, annotated with 461,292 \nquality ratings, resulting in over 10,000 fully annotated conversation trees. The corpus \nis a product of a worldwide crowd-sourcing effort… See the full description on the dataset page: https://huggingface.co/datasets/OpenAssistant/oasst1.",
-      "downloads": 144499,
+      "downloads": 143757,
       "tags": [
         "language:en",
         "language:es",
@@ -2525,7 +2465,7 @@
       "private": false,
       "sha": "e9c87b4abb2609913751f9b26553fdb9c061796c",
       "description": "🐋 The OpenOrca Dataset! 🐋\n\n\n\nWe are thrilled to announce the release of the OpenOrca dataset!\nThis rich collection of augmented FLAN data aligns, as best as possible, with the distributions outlined in the Orca paper.\nIt has been instrumental in generating high-performing model checkpoints and serves as a valuable resource for all NLP researchers and developers!\n\n\t\n\t\t\n\t\n\t\n\t\tOfficial Models\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tMistral-7B-OpenOrca\n\t\n\nOur latest model, the first 7B to score better overall than all… See the full description on the dataset page: https://huggingface.co/datasets/Open-Orca/OpenOrca.",
-      "downloads": 15629,
+      "downloads": 15890,
       "tags": [
         "task_categories:text-classification",
         "task_categories:token-classification",
@@ -2563,11 +2503,11 @@
       "disabled": false,
       "gated": "auto",
       "lastModified": "2025-10-28T14:44:54+00:00",
-      "likes": 1541,
+      "likes": 1542,
       "private": false,
       "sha": "682dd723ee1e1697e00360edccf2366dc8418dd9",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tGAIA dataset\n\t\n\nGAIA is a benchmark which aims at evaluating next-generation LLMs (LLMs with augmented capabilities due to added tooling, efficient prompting, access to search, etc).\nWe added gating to prevent bots from scraping the dataset. Please do not reshare the validation or test set in a crawlable format.\n\n\t\n\t\t\n\t\n\t\n\t\tData and leaderboard\n\t\n\nGAIA is made of more than 450 non-trivial question with an unambiguous answer, requiring different levels of tooling and autonomy to… See the full description on the dataset page: https://huggingface.co/datasets/gaia-benchmark/GAIA.",
-      "downloads": 30417,
+      "downloads": 29958,
       "tags": [
         "language:en",
         "size_categories:n<1K",
@@ -2603,7 +2543,7 @@
       "private": false,
       "sha": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\t📚 FineWeb-Edu\n\t\n\n\n    \n\n\n\n1.3 trillion tokens of the finest educational data the 🌐 web has to offer\n\nPaper: https://arxiv.org/abs/2406.17557\n\n\t\n\t\t\n\t\n\t\n\t\tWhat is it?\n\t\n\n📚 FineWeb-Edu  dataset consists of 1.3T tokens  and  5.4T tokens (FineWeb-Edu-score-2) of educational web pages filtered from 🍷 FineWeb dataset. This is the 1.3 trillion version.\nTo enhance FineWeb's quality, we developed an educational quality classifier using annotations generated by LLama3-70B-Instruct. We… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu.",
-      "downloads": 802193,
+      "downloads": 815743,
       "tags": [
         "task_categories:text-generation",
         "language:en",
@@ -2719,11 +2659,11 @@
       "disabled": false,
       "gated": "manual",
       "lastModified": "2026-12-25T11:38:42+00:00",
-      "likes": 1500,
+      "likes": 1537,
       "private": false,
       "sha": "c83ef97b9c4e932dd45c08e31859005d90fc36a7",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tChina A-Share Level-2 Archive\n\t\n\n2017–2026 · Quotes, orders and trades · Parquet\nA historical archive of Chinese exchange Level-2 data, supplied through a vendor export.\nIt includes ten-level quote snapshots, individual order messages and trade-stream records.\nThe files cover A-share stocks and non-stock instruments such as ETFs and bonds.\n“Full-market” describes the export's scope, not a guarantee that every instrument or message is present.\n中国证券市场 Level-2… See the full description on the dataset page: https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data.",
-      "downloads": 440327,
+      "downloads": 458042,
       "tags": [
         "license:other",
         "size_categories:n>1T",
@@ -2751,11 +2691,11 @@
       "disabled": false,
       "gated": "auto",
       "lastModified": "2026-01-20T22:42:17+00:00",
-      "likes": 1410,
+      "likes": 1414,
       "private": false,
       "sha": "5a81a4c7271a2a2a312b9a690f0c2fde837e4c29",
       "description": "\n\n\n[!NOTE]\nIMPORTANT: Please help us protect the integrity of this benchmark by not publicly sharing, re-uploading, or distributing the dataset.\n\n\n\t\n\t\t\n\t\n\t\n\t\tHumanity's Last Exam\n\t\n\n🌐 Website | 📄 Paper |  GitHub\nCenter for AI Safety & Scale AI\n\nHumanity's Last Exam (HLE) is a multi-modal benchmark at the frontier of human knowledge, designed to be the final closed-ended academic benchmark of its kind with broad subject coverage. Humanity's Last Exam consists of 2,500 questions across dozens… See the full description on the dataset page: https://huggingface.co/datasets/cais/hle.",
-      "downloads": 70785,
+      "downloads": 69961,
       "tags": [
         "benchmark:official",
         "license:mit",
@@ -2778,17 +2718,58 @@
       ]
     },
     {
+      "_id": "656523d6bfb751371817c448",
+      "id": "Idavidrein/gpqa",
+      "author": "Idavidrein",
+      "disabled": false,
+      "gated": "auto",
+      "lastModified": "2026-09-21T22:29:06+00:00",
+      "likes": 1262,
+      "private": false,
+      "sha": "83022cefff930aea54f654c0b282e74b9eeda5c6",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for GPQA\n\t\n\n\n\nGPQA is a multiple-choice, Q&A dataset of very hard questions written and validated by experts in biology, physics, and chemistry. When attempting questions out of their own domain (e.g., a physicist answers a chemistry question), these experts get only 34% accuracy, despite spending >30m with full access to Google.\nWe request that you do not reveal examples from this dataset in plain text or images online, to reduce the risk of leakage into foundation… See the full description on the dataset page: https://huggingface.co/datasets/Idavidrein/gpqa.",
+      "downloads": 123969,
+      "tags": [
+        "benchmark:official",
+        "benchmark:eval-yaml",
+        "task_categories:question-answering",
+        "task_categories:text-generation",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2311.12022",
+        "region:us",
+        "open-domain-qa",
+        "open-book-qa",
+        "multiple-choice-qa"
+      ],
+      "createdAt": "2023-11-27T23:18:46+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Tabular",
+        "Text"
+      ]
+    },
+    {
       "_id": "6751d39f333cc16b83338960",
       "id": "HuggingFaceFW/fineweb-2",
       "author": "HuggingFaceFW",
       "disabled": false,
       "gated": false,
       "lastModified": "2025-10-27T18:32:07+00:00",
-      "likes": 1260,
+      "likes": 1262,
       "private": false,
       "sha": "af9c13333eb981300149d5ca60a8e9d659b276b9",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\t🥂 FineWeb2\n\t\n\n\n    \n\n\n\nA sparkling update with 1000s of languages\n\n\n\t\n\t\t\n\t\n\t\n\t\tWhat is it?\n\t\n\nThis is the second iteration of the popular 🍷 FineWeb dataset, bringing high quality pretraining data to over 1000 🗣️ languages.\nThe 🥂 FineWeb2 dataset is fully reproducible, available under the permissive ODC-By 1.0 license and extensively validated through hundreds of ablation experiments.\nIn particular, on the set of 9 diverse languages we used to guide our processing decisions, 🥂… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFaceFW/fineweb-2.",
-      "downloads": 478123,
+      "downloads": 491442,
       "tags": [
         "task_categories:text-generation",
         "language:aai",
@@ -4623,58 +4604,17 @@
       ]
     },
     {
-      "_id": "656523d6bfb751371817c448",
-      "id": "Idavidrein/gpqa",
-      "author": "Idavidrein",
-      "disabled": false,
-      "gated": "auto",
-      "lastModified": "2026-09-21T22:29:06+00:00",
-      "likes": 1259,
-      "private": false,
-      "sha": "83022cefff930aea54f654c0b282e74b9eeda5c6",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for GPQA\n\t\n\n\n\nGPQA is a multiple-choice, Q&A dataset of very hard questions written and validated by experts in biology, physics, and chemistry. When attempting questions out of their own domain (e.g., a physicist answers a chemistry question), these experts get only 34% accuracy, despite spending >30m with full access to Google.\nWe request that you do not reveal examples from this dataset in plain text or images online, to reduce the risk of leakage into foundation… See the full description on the dataset page: https://huggingface.co/datasets/Idavidrein/gpqa.",
-      "downloads": 126071,
-      "tags": [
-        "benchmark:official",
-        "benchmark:eval-yaml",
-        "task_categories:question-answering",
-        "task_categories:text-generation",
-        "language:en",
-        "license:cc-by-4.0",
-        "size_categories:1K<n<10K",
-        "format:csv",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:pandas",
-        "library:polars",
-        "library:mlcroissant",
-        "arxiv:2311.12022",
-        "region:us",
-        "open-domain-qa",
-        "open-book-qa",
-        "multiple-choice-qa"
-      ],
-      "createdAt": "2023-11-27T23:18:46+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Tabular",
-        "Text"
-      ]
-    },
-    {
       "_id": "650a9248d26103b6eee3ea7b",
       "id": "lmsys/lmsys-chat-1m",
       "author": "lmsys",
       "disabled": false,
       "gated": "auto",
       "lastModified": "2024-07-27T09:28:42+00:00",
-      "likes": 1233,
+      "likes": 1236,
       "private": false,
       "sha": "200748d9d3cddcc9d782887541057aca0b18c5da",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tLMSYS-Chat-1M: A Large-Scale Real-World LLM Conversation Dataset\n\t\n\nThis dataset contains one million real-world conversations with 25 state-of-the-art LLMs.\nIt is collected from 210K unique IP addresses in the wild on the Vicuna demo and Chatbot Arena website from April to August 2023.\nEach sample includes a conversation ID, model name, conversation text in OpenAI API JSON format, detected language tag, and OpenAI moderation API tag.\nUser consent is obtained through the \"Terms of… See the full description on the dataset page: https://huggingface.co/datasets/lmsys/lmsys-chat-1m.",
-      "downloads": 12932,
+      "downloads": 12634,
       "tags": [
         "size_categories:1M<n<10M",
         "format:parquet",
@@ -4704,7 +4644,7 @@
       "private": false,
       "sha": "fc2c9e8a37b38f38da6d449564a8c350b244aef4",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tNews\n\t\n\n[2025/04/22] We split the data and kept only the medical SFT dataset (medical_o1_sft.json). The file medical_o1_sft_mix.json contains a mix of medical and general instruction data.\n[2025/02/22] We released the distilled dataset from Deepseek-R1 based on medical verifiable problems. You can use it to initialize your models with the reasoning chain from Deepseek-R1.\n[2024/12/25] We open-sourced the medical reasoning dataset for SFT, built on medical verifiable problems and an… See the full description on the dataset page: https://huggingface.co/datasets/FreedomIntelligence/medical-o1-reasoning-SFT.",
-      "downloads": 27222,
+      "downloads": 26440,
       "tags": [
         "task_categories:question-answering",
         "task_categories:text-generation",
@@ -4737,11 +4677,11 @@
       "disabled": false,
       "gated": "auto",
       "lastModified": "2026-05-03T15:03:12+00:00",
-      "likes": 1182,
+      "likes": 1183,
       "private": false,
       "sha": "2f59b2077b9da34dd4e43618e705c7cb962c9a66",
       "description": "\n\n\n\t\n\t\t\n\t\n\t\n\t\tBONES-SEED: Skeletal Everyday Embodiment Dataset\n\t\n\nBONES-SEED is an open dataset of 142,220 annotated human motion animations for humanoid robotics. It provides motion capture data in SOMA and Unitree G1 formats, with natural language descriptions, temporal segmentation, and detailed skeletal metadata.\n\nProject website: bones.studio/datasets/seed\nInteractive viewer: seed-viewer.bones.studio\nAssociated code: github.com/bones-studio/seed-viewer\n\n\n\t\n\t\t\n\n\n\n\n\t\t\nTotal motions\n142,220… See the full description on the dataset page: https://huggingface.co/datasets/bones-studio/seed.",
-      "downloads": 24561,
+      "downloads": 24606,
       "tags": [
         "task_categories:robotics",
         "task_categories:text-to-video",
@@ -4783,7 +4723,7 @@
       "private": false,
       "sha": "60067b257337df8d7879142d870944fe4c6ab20d",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tNegative Embedding\n\t\n\nThis is a Negative Embedding trained with Counterfeit. Please use it in the \"\\stable-diffusion-webui\\embeddings\" folder.It can be used with other models, but the effectiveness is not certain.  \n\n\t\n\t\t\n\t\n\t\n\t\tCounterfeit-V2.0.safetensors\n\t\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tAbyssOrangeMix2_sfw.safetensors\n\t\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tanything-v4.0-pruned.safetensors\n\t\n\n\n",
-      "downloads": 4311,
+      "downloads": 4547,
       "tags": [
         "license:other",
         "size_categories:n<1K",
@@ -4795,38 +4735,7 @@
       ],
       "createdAt": "2023-02-01T10:58:06+00:00",
       "key": "",
-      "viewer_sample_rows": [
-        {
-          "row_idx": 0,
-          "row": {
-            "image": {
-              "src": "https://datasets-server.huggingface.co/cached-assets/gsdf/EasyNegative/--/60067b257337df8d7879142d870944fe4c6ab20d/--/default/train/0/image/image.png?Expires=1798236093&Signature=jKL~XIIbgGxPcMITPqrTEyErUYZxYJabwPCjhPpKpq5gtNV4vYRT6OSqonpLKZGSjjjFMzTDLRwmSbQCeGIXkdFfVib4ON1AGcSC4zmfhERdVsGqF6dZrLgdVYrSn1h~Bs9AtZUcYQbbRLSKvkzqvXPWE25PfbmZnBJF4jDsoDAMmVGVgQptaslPrgUyLYyyAMUIMD5N84mSh6ARqT2J3~3GHuBjIktyhElkksILdv7-Cz1FhMhib50dTFgQ8LGeEG7mn53FeD~1UEej5rcvJg6aiG7eaqgiSc6~EC0-ezTU~wPMc8hjAFgb4zQWjgypQvFsIu5fDaXl94rAzbcFyg__&Key-Pair-Id=K3C0L9WB6U5DUC",
-              "height": 1930,
-              "width": 3387
-            }
-          }
-        },
-        {
-          "row_idx": 1,
-          "row": {
-            "image": {
-              "src": "https://datasets-server.huggingface.co/cached-assets/gsdf/EasyNegative/--/60067b257337df8d7879142d870944fe4c6ab20d/--/default/train/1/image/image.png?Expires=1798236093&Signature=cU3tEpVq1HqYYyMvoBoI5ew0-utY8JKgs6GRMTiQnf2TdCGIrRHnTyxImcVmi~9d0VFqpeC7ggvS~zQ0fYSnKoLyKRUSyNMGVM0rS-SiT2TPdE3AFFjuRsGh6yIpd52donQSXNYpVkpBUIZJfNIloJdUu6Wv3iD3tmh6evR4bRPMXgfe4pLJPSIB4gmG30puF8bqg2O95j3ZigxVTblgQD-kG0xyV8rBe~KCZLldVUNJj32Eeh28rxwATRw4isK5vCrsf1z85Sp51X81dFKlTFHsXIxOVR~zW6BNLY4ULgOaKdNvoK12VJfW6xOpAI2i6jy1--TfqgV3IbIxrcBANg__&Key-Pair-Id=K3C0L9WB6U5DUC",
-              "height": 1930,
-              "width": 3387
-            }
-          }
-        },
-        {
-          "row_idx": 2,
-          "row": {
-            "image": {
-              "src": "https://datasets-server.huggingface.co/cached-assets/gsdf/EasyNegative/--/60067b257337df8d7879142d870944fe4c6ab20d/--/default/train/2/image/image.png?Expires=1798236093&Signature=iXPyz3HvGT4gniaO89WKRLnl0puNkx5Nhs8f6trtCGet4414ESOsJBcrH1o60cCugVJ1-Hc6jbE92r3MZ4o8eLQ1KDD7vP4tQEmjEffDxfCModu9tEjGp14qrMmlYrbFmj-LxugtFJgHz8Cz04eRCuLPkCSYf9rNoiCSMEDs1Kg~ImC--3iG~rvc4ab3s4iZyMYFoSinNIkecGPaqrrilWg8uN5lNLcTNNx~URS7wcGeeXlKu2Wd9t1wTbGD~qob~K8uriOHE9C21EsvZYeNLd1ScQSY73vYjcHBHyhssRj4nkx0dy~4A~2MoEKEsGzmkynvwjrVhrE1bIgPTMKm6A__&Key-Pair-Id=K3C0L9WB6U5DUC",
-              "height": 1930,
-              "width": 3387
-            }
-          }
-        }
-      ],
+      "viewer_sample_rows": [],
       "modalities": [
         "Image"
       ]
@@ -4838,11 +4747,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2026-10-10T12:16:08+00:00",
-      "likes": 1174,
+      "likes": 1175,
       "private": false,
       "sha": "4904ca0c09044f447aff16e4f66b6f2f53c9f702",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nThis dataset contains 10,000 agentic coding and reasoning multi-turn high-quality traces generated by the new Fable 5.1 model using max reasoning effort.\nIt holds almost 500,000,000 tokens of step-by-step chain-of-thought programming across multiple complex domains. \nIt has also been deduplicated and heavily filtered to remove low-quality traces, keeping only high-quality traces.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Statistics\n\t\n\n\n\t\n\t\t\nMetric\nValue\n\n\n\t\t\nTotal Examples\n10,000… See the full description on the dataset page: https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x.",
-      "downloads": 5309,
+      "downloads": 5313,
       "tags": [
         "task_categories:text-generation",
         "task_categories:question-answering",
@@ -4884,789 +4793,7 @@
       ],
       "createdAt": "2026-09-02T12:52:47+00:00",
       "key": "",
-      "viewer_sample_rows": [
-        {
-          "row_idx": 0,
-          "row": {
-            "messages": [
-              {
-                "role": "system",
-                "content": "You are an autonomous coding agent running on the user's machine.\n\nYou work in the current directory of a real repository. Use your tools to read, search, create, and edit files and to run shell commands (tests, builds, type-checkers). Some tools are deferred: only their names are known until you lo…"
-              },
-              {
-                "role": "user",
-                "content": "# Wave-4 authoring-agent preamble (read this first, follow exactly)\n\nYou are authoring seeds for the fable-code training-data pipeline. Repo root:\nthis directory. Everything below is mandatory.\n\n## Read before writing anything\n\n1. `tasks/SEED_SPEC.md` — the seed spec, quality bar, and mandatory\n   s…"
-              },
-              {
-                "role": "assistant",
-                "content": "<thought>\nI'll start by reading the required specs and checking the existing seed catalog.\n</thought>",
-                "tool_calls": [
-                  {
-                    "id": "call_0",
-                    "type": "function",
-                    "function": {
-                      "name": "list_dir",
-                      "arguments": "{\"path\": \"<directory_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_1",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_0",
-                "name": "list_dir",
-                "content": "bash-argfwd\nbash-dotlink\nbash-dureport\nbash-feedmix\nbash-filedrop\nbash-fixedw\nbash-flockq\nbash-inventory\nbash-jobpool\nbash-jqreport\nbash-ledgersnap\nbash-logtop\nbash-lostcount\nbash-mdtoc\nbash-microtap\nbash-nulwalk\nbash-offload\nbash-pathfind\nbash-photosort\nbash-poolsheet\nbash-quoteargs\nbash-relgate\nba…"
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_1",
-                "name": "read_file",
-                "content": "# Seed authoring spec\n\nA **seed** is one software-engineering task the teacher (headless Fable 5)\nwill solve on camera. Seeds are the quality ceiling of the whole dataset: a\nlazy seed makes a lazy trace makes a worse model.\n\nFour kinds, all sharing the same layout and verification:\n\n- **debug** — a …"
-              }
-            ],
-            "tools": [
-              {
-                "type": "function",
-                "function": {
-                  "name": "write_file",
-                  "description": "Write or edit file",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      },
-                      "content": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path",
-                      "content"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "bash",
-                  "description": "Run a shell command",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "command": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "command"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "read_file",
-                  "description": "Read file contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "search",
-                  "description": "Search for text or files",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "query": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "query"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "list_dir",
-                  "description": "List directory contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              }
-            ]
-          }
-        },
-        {
-          "row_idx": 1,
-          "row": {
-            "messages": [
-              {
-                "role": "system",
-                "content": "You are an autonomous coding agent running on the user's machine.\n\nYou work in the current directory of a real repository. Use your tools to read, search, create, and edit files and to run shell commands (tests, builds, type-checkers). Some tools are deferred: only their names are known until you lo…"
-              },
-              {
-                "role": "user",
-                "content": "# Wave-8 enterprise-integration seed authoring preamble\n\nYou are the sole seed author for one Wave-8 chunk. Repo root is the current\ndirectory. These instructions are mandatory and supplement `tasks/SEED_SPEC.md`.\n\n## Read before writing\n\n1. Read all of `tasks/SEED_SPEC.md`.\n2. Read the Wave-8 laws,…"
-              },
-              {
-                "role": "assistant",
-                "content": "<thought>\nI'll start by reading the spec and catalog, then check for existing 8D seeds.\n</thought>",
-                "tool_calls": [
-                  {
-                    "id": "call_0",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_1",
-                    "type": "function",
-                    "function": {
-                      "name": "list_dir",
-                      "arguments": "{\"path\": \"<directory_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_2",
-                    "type": "function",
-                    "function": {
-                      "name": "bash",
-                      "arguments": "{\"command\": \"<bash_command>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_3",
-                    "type": "function",
-                    "function": {
-                      "name": "bash",
-                      "arguments": "{\"command\": \"<bash_command>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_4",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_0",
-                "name": "read_file",
-                "content": "# Seed authoring spec\n\nA **seed** is one software-engineering task the teacher (headless Fable 5)\nwill solve on camera. Seeds are the quality ceiling of the whole dataset: a\nlazy seed makes a lazy trace makes a worse model.\n\nFour kinds, all sharing the same layout and verification:\n\n- **debug** — a …"
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_1",
-                "name": "list_dir",
-                "content": "asm-bjval\nasm-boardfmt\nasm-lcgdeal\nasm-lifestep\nasm-rle\nasm-tttwin\nbash-argfwd\nbash-dotlink\nbash-dureport\nbash-feedmix\nbash-filedrop\nbash-fixedw\nbash-flockq\nbash-inventory\nbash-jobpool\nbash-jqreport\nbash-ledgersnap\nbash-lifegame\nbash-logtop\nbash-lostcount\nbash-mastermind\nbash-mdtoc\nbash-microtap\nbas…"
-              }
-            ],
-            "tools": [
-              {
-                "type": "function",
-                "function": {
-                  "name": "bash",
-                  "description": "Run a shell command",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "command": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "command"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "write_file",
-                  "description": "Write or edit file",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      },
-                      "content": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path",
-                      "content"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "read_file",
-                  "description": "Read file contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "list_dir",
-                  "description": "List directory contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              }
-            ]
-          }
-        },
-        {
-          "row_idx": 2,
-          "row": {
-            "messages": [
-              {
-                "role": "system",
-                "content": "You are an autonomous coding agent running on the user's machine.\n\nYou work in the current directory of a real repository. Use your tools to read, search, create, and edit files and to run shell commands (tests, builds, type-checkers). Some tools are deferred: only their names are known until you lo…"
-              },
-              {
-                "role": "user",
-                "content": "# Wave-8 enterprise-integration seed authoring preamble\n\nYou are the sole seed author for one Wave-8 chunk. Repo root is the current\ndirectory. These instructions are mandatory and supplement `tasks/SEED_SPEC.md`.\n\n## Read before writing\n\n1. Read all of `tasks/SEED_SPEC.md`.\n2. Read the Wave-8 laws,…"
-              },
-              {
-                "role": "assistant",
-                "content": "<thought>\nI'm the Wave-8 chunk 8A seed author. Let me start by reading the spec, the Wave-8 catalog, and checking the existing seeds.\n</thought>",
-                "tool_calls": [
-                  {
-                    "id": "call_0",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_1",
-                    "type": "function",
-                    "function": {
-                      "name": "list_dir",
-                      "arguments": "{\"path\": \"<directory_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_2",
-                    "type": "function",
-                    "function": {
-                      "name": "list_dir",
-                      "arguments": "{\"path\": \"<directory_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_3",
-                    "type": "function",
-                    "function": {
-                      "name": "bash",
-                      "arguments": "{\"command\": \"<bash_command>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_4",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_0",
-                "name": "read_file",
-                "content": "# Seed authoring spec\n\nA **seed** is one software-engineering task the teacher (headless Fable 5)\nwill solve on camera. Seeds are the quality ceiling of the whole dataset: a\nlazy seed makes a lazy trace makes a worse model.\n\nFour kinds, all sharing the same layout and verification:\n\n- **debug** — a …"
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_1",
-                "name": "list_dir",
-                "content": "SEED_SPEC.md\nWAVE10_AGENT_PREAMBLE.md\nWAVE10_USECASES.md\nWAVE11_AGENT_PREAMBLE.md\nWAVE11_USECASES.md\nWAVE12_AGENT_PREAMBLE.md\nWAVE12_USECASES.md\nWAVE13_AGENT_PREAMBLE.md\nWAVE13_USECASES.md\nWAVE14_AGENT_PREAMBLE.md\nWAVE14_USECASES.md\nWAVE4_AGENT_PREAMBLE.md\nWAVE4_USECASES.md\nWAVE5_USECASES.md\nWAVE6_U…"
-              }
-            ],
-            "tools": [
-              {
-                "type": "function",
-                "function": {
-                  "name": "write_file",
-                  "description": "Write or edit file",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      },
-                      "content": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path",
-                      "content"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "bash",
-                  "description": "Run a shell command",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "command": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "command"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "read_file",
-                  "description": "Read file contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "search",
-                  "description": "Search for text or files",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "query": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "query"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "list_dir",
-                  "description": "List directory contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              }
-            ]
-          }
-        },
-        {
-          "row_idx": 3,
-          "row": {
-            "messages": [
-              {
-                "role": "system",
-                "content": "You are an autonomous coding agent running on the user's machine.\n\nYou work in the current directory of a real repository. Use your tools to read, search, create, and edit files and to run shell commands (tests, builds, type-checkers). Some tools are deferred: only their names are known until you lo…"
-              },
-              {
-                "role": "user",
-                "content": "# Wave-4 authoring-agent preamble (read this first, follow exactly)\n\nYou are authoring seeds for the fable-code training-data pipeline. Repo root:\nthis directory. Everything below is mandatory.\n\n## Read before writing anything\n\n1. `tasks/SEED_SPEC.md` — the seed spec, quality bar, and mandatory\n   s…"
-              },
-              {
-                "role": "assistant",
-                "content": "<thought>\nI'll start by reading the required specs and checking the current state of the seed catalog.\n</thought>",
-                "tool_calls": [
-                  {
-                    "id": "call_0",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_1",
-                    "type": "function",
-                    "function": {
-                      "name": "list_dir",
-                      "arguments": "{\"path\": \"<directory_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_2",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_3",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_4",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_0",
-                "name": "read_file",
-                "content": "# Seed authoring spec\n\nA **seed** is one software-engineering task the teacher (headless Fable 5)\nwill solve on camera. Seeds are the quality ceiling of the whole dataset: a\nlazy seed makes a lazy trace makes a worse model.\n\nFour kinds, all sharing the same layout and verification:\n\n- **debug** — a …"
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_1",
-                "name": "list_dir",
-                "content": "bash-argfwd\nbash-dotlink\nbash-dureport\nbash-filedrop\nbash-fixedw\nbash-flockq\nbash-inventory\nbash-jobpool\nbash-jqreport\nbash-ledgersnap\nbash-logtop\nbash-lostcount\nbash-mdtoc\nbash-microtap\nbash-nulwalk\nbash-offload\nbash-pathfind\nbash-photosort\nbash-poolsheet\nbash-quoteargs\nbash-relgate\nbash-retryrun\nb…"
-              }
-            ],
-            "tools": [
-              {
-                "type": "function",
-                "function": {
-                  "name": "search",
-                  "description": "Search for text or files",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "query": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "query"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "bash",
-                  "description": "Run a shell command",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "command": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "command"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "read_file",
-                  "description": "Read file contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "list_dir",
-                  "description": "List directory contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              }
-            ]
-          }
-        },
-        {
-          "row_idx": 4,
-          "row": {
-            "messages": [
-              {
-                "role": "system",
-                "content": "You are an autonomous coding agent running on the user's machine.\n\nYou work in the current directory of a real repository. Use your tools to read, search, create, and edit files and to run shell commands (tests, builds, type-checkers). Some tools are deferred: only their names are known until you lo…"
-              },
-              {
-                "role": "user",
-                "content": "# Wave-4 authoring-agent preamble (read this first, follow exactly)\n\nYou are authoring seeds for the fable-code training-data pipeline. Repo root:\nthis directory. Everything below is mandatory.\n\n## Read before writing anything\n\n1. `tasks/SEED_SPEC.md` — the seed spec, quality bar, and mandatory\n   s…"
-              },
-              {
-                "role": "assistant",
-                "content": "<thought>\nI'll start by reading the required specs and checking the existing seed catalog.\n</thought>",
-                "tool_calls": [
-                  {
-                    "id": "call_0",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_1",
-                    "type": "function",
-                    "function": {
-                      "name": "list_dir",
-                      "arguments": "{\"path\": \"<directory_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_2",
-                    "type": "function",
-                    "function": {
-                      "name": "bash",
-                      "arguments": "{\"command\": \"<bash_command>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_3",
-                    "type": "function",
-                    "function": {
-                      "name": "read_file",
-                      "arguments": "{\"path\": \"<file_path>\"}"
-                    }
-                  },
-                  {
-                    "id": "call_5",
-                    "type": "function",
-                    "function": {
-                      "name": "bash",
-                      "arguments": "{\"command\": \"<bash_command>\"}"
-                    }
-                  }
-                ]
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_0",
-                "name": "read_file",
-                "content": "# Seed authoring spec\n\nA **seed** is one software-engineering task the teacher (headless Fable 5)\nwill solve on camera. Seeds are the quality ceiling of the whole dataset: a\nlazy seed makes a lazy trace makes a worse model.\n\nFour kinds, all sharing the same layout and verification:\n\n- **debug** — a …"
-              },
-              {
-                "role": "tool",
-                "tool_call_id": "call_1",
-                "name": "list_dir",
-                "content": "bash-argfwd\nbash-dotlink\nbash-dureport\nbash-feedmix\nbash-filedrop\nbash-fixedw\nbash-flockq\nbash-inventory\nbash-jobpool\nbash-jqreport\nbash-ledgersnap\nbash-logtop\nbash-lostcount\nbash-mdtoc\nbash-microtap\nbash-nulwalk\nbash-offload\nbash-pathfind\nbash-photosort\nbash-poolsheet\nbash-quoteargs\nbash-relgate\nba…"
-              }
-            ],
-            "tools": [
-              {
-                "type": "function",
-                "function": {
-                  "name": "write_file",
-                  "description": "Write or edit file",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      },
-                      "content": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path",
-                      "content"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "bash",
-                  "description": "Run a shell command",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "command": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "command"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "read_file",
-                  "description": "Read file contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "search",
-                  "description": "Search for text or files",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "query": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "query"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "function",
-                "function": {
-                  "name": "list_dir",
-                  "description": "List directory contents",
-                  "parameters": {
-                    "type": "object",
-                    "properties": {
-                      "path": {
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "path"
-                    ]
-                  }
-                }
-              }
-            ]
-          }
-        }
-      ],
+      "viewer_sample_rows": [],
       "modalities": [
         "Text"
       ]
@@ -5682,7 +4809,7 @@
       "private": false,
       "sha": "398f92572e94f4793e41c22ab7ea2a788d9e7de4",
       "description": "RedPajama is a clean-room, fully open-source implementation of the LLaMa dataset.",
-      "downloads": 2628,
+      "downloads": 2610,
       "tags": [
         "task_categories:text-generation",
         "language:en",
@@ -5704,7 +4831,7 @@
       "private": false,
       "sha": "a8b90f4a75c7dc01ccd177aad177aca11573e137",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tCAD-1K Open v2 - 1,018.1229 Hours\n\t\n\n509 end-to-end, single-display Windows CAD task recordings across seven CAD software families.\nEach task contains:\n\ntask_desc.json - task prompt, application, reference-input paths, and expected deliverables\ninput_files/ - reference inputs named input.ext or input_N.ext\noutput_files/ - submitted CAD deliverables and supplemental outputs named output.ext or output_N.ext\nrubrics.json - task-specific evaluation criteria\ntask_overview.pdf - review… See the full description on the dataset page: https://huggingface.co/datasets/markov-ai/cad-1000-hours.",
-      "downloads": 95760,
+      "downloads": 99325,
       "tags": [
         "license:cc-by-nc-4.0",
         "modality:document",
@@ -5725,11 +4852,11 @@
       "disabled": false,
       "gated": "auto",
       "lastModified": "2026-12-21T00:21:02+00:00",
-      "likes": 1112,
+      "likes": 1113,
       "private": false,
       "sha": "be9f00f7c097b82c9c1f1b144895b62a79d0c76d",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for The Stack\n\t\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tChangelog\n\t\n\n\n\t\n\t\t\nRelease\nDescription\n\n\n\t\t\nv1.0\nInitial release of the Stack. Included 30 programming languages and 18 permissive licenses. Note: Three included licenses (MPL/EPL/LGPL) are considered weak copyleft licenses. The resulting near-deduplicated dataset is 3TB in size.\n\n\nv1.1\nThe three copyleft licenses ((MPL/EPL/LGPL) were excluded and the list of permissive licenses extended to 193 licenses in total. The list of programming… See the full description on the dataset page: https://huggingface.co/datasets/bigcode/the-stack.",
-      "downloads": 11994,
+      "downloads": 11996,
       "tags": [
         "task_categories:text-generation",
         "language_creators:crowdsourced",
@@ -5770,7 +4897,7 @@
       "sha": "7f48140530a023e9ea4c5cfb141160922727d4d3",
       "citation": "@article{dolma,\n  title = {{Dolma: An Open Corpus of Three Trillion Tokens for Language Model Pretraining Research}},\n  author = {\n    Luca Soldaini and Rodney Kinney and Akshita Bhagia and Dustin Schwenk and David Atkinson and\n    Russell Authur and Ben Bogin and Khyathi Chandu and Jennifer Dumas and Yanai Elazar and\n    Valentin Hofmann and Ananya Harsh Jha and Sachin Kumar and Li Lucy and Xinxi Lyu and Ian Magnusson and\n    Jacob Morrison and Niklas Muennighoff and Aakanksha Naik and Crystal Nam and Matthew E. Peters and\n    Abhilasha Ravichander and Kyle Richardson and Zejiang Shen and Emma Strubell and Nishant Subramani and\n    Oyvind Tafjord and Evan Pete Walsh and Hannaneh Hajishirzi and Noah A. Smith and Luke Zettlemoyer and\n    Iz Beltagy and Dirk Groeneveld and Jesse Dodge and Kyle Lo\n},\n  year = {2024},\n  journal={arXiv preprint},\n}",
       "description": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
-      "downloads": 3936,
+      "downloads": 3987,
       "tags": [
         "task_categories:text-generation",
         "language:en",
@@ -5799,7 +4926,7 @@
       "private": false,
       "sha": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tSummary\n\t\n\ndatabricks-dolly-15k is an open source dataset of instruction-following records generated by thousands of Databricks employees in several \nof the behavioral categories outlined in the InstructGPT paper, including brainstorming, classification, \nclosed QA, generation, information extraction, open QA, and summarization.\nThis dataset can be used for any purpose, whether academic or commercial,  under the terms of the \nCreative Commons Attribution-ShareAlike 3.0 Unported… See the full description on the dataset page: https://huggingface.co/datasets/databricks/databricks-dolly-15k.",
-      "downloads": 149230,
+      "downloads": 150000,
       "tags": [
         "task_categories:question-answering",
         "task_categories:summarization",
@@ -5817,53 +4944,7 @@
       ],
       "createdAt": "2023-04-11T16:43:13+00:00",
       "key": "",
-      "viewer_sample_rows": [
-        {
-          "row_idx": 0,
-          "row": {
-            "instruction": "When did Virgin Australia start operating?",
-            "context": "Virgin Australia, the trading name of Virgin Australia Airlines Pty Ltd, is an Australian-based airline. It is the largest airline by fleet size to use the Virgin brand. It commenced services on 31 August 2000 as Virgin Blue, with two aircraft on a single route. It suddenly found itself as a major a…",
-            "response": "Virgin Australia commenced services on 31 August 2000 as Virgin Blue, with two aircraft on a single route.",
-            "category": "closed_qa"
-          }
-        },
-        {
-          "row_idx": 1,
-          "row": {
-            "instruction": "Which is a species of fish? Tope or Rope",
-            "context": "",
-            "response": "Tope",
-            "category": "classification"
-          }
-        },
-        {
-          "row_idx": 2,
-          "row": {
-            "instruction": "Why can camels survive for long without water?",
-            "context": "",
-            "response": "Camels use the fat in their humps to keep them filled with energy and hydration for long periods of time.",
-            "category": "open_qa"
-          }
-        },
-        {
-          "row_idx": 3,
-          "row": {
-            "instruction": "Alice's parents have three daughters: Amy, Jessy, and what’s the name of the third daughter?",
-            "context": "",
-            "response": "The name of the third daughter is Alice",
-            "category": "open_qa"
-          }
-        },
-        {
-          "row_idx": 4,
-          "row": {
-            "instruction": "When was Tomoaki Komorida born?",
-            "context": "Komorida was born in Kumamoto Prefecture on July 10, 1981. After graduating from high school, he joined the J1 League club Avispa Fukuoka in 2000. Although he debuted as a midfielder in 2001, he did not play much and the club was relegated to the J2 League at the end of the 2001 season. In 2002, he …",
-            "response": "Tomoaki Komorida was born on July 10,1981.",
-            "category": "closed_qa"
-          }
-        }
-      ],
+      "viewer_sample_rows": [],
       "modalities": [
         "Text"
       ]
@@ -5879,7 +4960,7 @@
       "private": false,
       "sha": "bf78f8c8cbafa6d07718111a94d41e2dd79ddaa7",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tPixel Art Atlas · 1.4M Synthetic Sprites\n\t\n\n\n1,409,404 synthetic game sprites with English captions, covering 6,194 training subjects. Each sprite is a native 16×16 image with a transparent background. The images were generated from text prompts with Krea 2 Turbo and a pixel art LoRA.\nCaption quality: Captions generally describe what the generator was asked to draw. Image–caption agreement has not been systematically reviewed. For example, a sprite may show a lit candle even when… See the full description on the dataset page: https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m.",
-      "downloads": 18099,
+      "downloads": 17078,
       "tags": [
         "task_categories:text-to-image",
         "language:en",
@@ -5917,7 +4998,7 @@
       "private": false,
       "sha": "dce01c9b08f87459cf36a430d809084718273017",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Alpaca\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nAlpaca is a dataset of 52,000 instructions and demonstrations generated by OpenAI's text-davinci-003 engine. This instruction data can be used to conduct instruction-tuning for language models and make the language model follow instruction better.\nThe authors built on the data generation pipeline from Self-Instruct framework and made the following modifications:\n\nThe text-davinci-003 engine to generate the instruction data… See the full description on the dataset page: https://huggingface.co/datasets/tatsu-lab/alpaca.",
-      "downloads": 167687,
+      "downloads": 166322,
       "tags": [
         "task_categories:text-generation",
         "language:en",
@@ -5946,11 +5027,11 @@
       "disabled": false,
       "gated": false,
       "lastModified": "2026-09-19T20:39:46+00:00",
-      "likes": 981,
+      "likes": 984,
       "private": false,
       "sha": "cee894837962fede5612cccf2a4c7cacf49b4c3a",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tarXiv Complete Corpus\n\t\n\nA snapshot of arXiv's metadata, version history, submission files and rendered\ndocuments. It covers 3,148,796 papers and includes file contents, paths, sizes\nand SHA-256 digests. Metadata comes from arXiv's OAI-PMH arXivRaw interface;\nfiles come from the GCS mirror, S3 source archives and direct PDF fetches.\nThis release holds a PDF for 99.47% of papers and 99.54% of versions reported\nwith a non-zero submission size. It is a one-off snapshot; coverage gaps… See the full description on the dataset page: https://huggingface.co/datasets/secemp9/arxiv-complete.",
-      "downloads": 106967,
+      "downloads": 110280,
       "tags": [
         "task_categories:text-generation",
         "task_categories:text-retrieval",
@@ -5983,684 +5064,111 @@
   ],
   "last_modified": [
     {
-      "_id": "6b16c7ef5dc8a72960557239",
-      "id": "StevenZhou0825/Weibo-dataset-0002",
-      "author": "StevenZhou0825",
+      "_id": "6ac02bc25d7b067feb59bf7e",
+      "id": "JoTalbot/octopus-eternal",
+      "author": "JoTalbot",
       "disabled": false,
-      "gated": "manual",
-      "lastModified": "2026-12-25T21:01:33+00:00",
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:45+00:00",
       "likes": 1,
       "private": false,
-      "sha": "64460651e6b3de0f0ec78fb4896e096e3c49351b",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tWeibo Dataset\n\t\n\nThis repository is part of the StevenZhou0825/Weibo-dataset personal Weibo archival and research corpus. It contains immutable, uncompressed TAR media shards associated with sent posts, favorites, repost chains, articles, comments, author avatars, and Weibo expressions.\n\n\t\n\t\t\n\t\n\t\n\t\tAccess and rights\n\t\n\nAccess requests are reviewed manually. Media remains in the representation downloaded from its source; TAR is only a container and does not grant additional rights.… See the full description on the dataset page: https://huggingface.co/datasets/StevenZhou0825/Weibo-dataset-0002.",
-      "downloads": 29008,
+      "sha": "83c5d17b6a8b1112f858f41b34f9057181152e2d",
+      "downloads": 45522,
       "tags": [
-        "region:us",
-        "weibo",
-        "social-media",
-        "web-archive",
-        "multimodal"
+        "region:us"
       ],
-      "createdAt": "2026-12-07T14:51:27+00:00",
+      "createdAt": "2026-10-02T22:10:10+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": []
     },
     {
-      "_id": "6b2e7fe4036a54bfc0b8d252",
-      "id": "disguisequence/mediaatlas-hydrus-originals-22",
-      "author": "disguisequence",
+      "_id": "6b2c862a858bf807cc1829b5",
+      "id": "kickdatabase/kicklog",
+      "author": "kickdatabase",
       "disabled": false,
-      "gated": "manual",
-      "lastModified": "2026-12-25T21:01:33+00:00",
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:44+00:00",
       "likes": 0,
       "private": false,
-      "sha": "d35adb971ca735b35cc3647a7ee19dd3aa607e98",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tMediaAtlas original custody\n\t\n\nContent-addressed original media for authorized catalog restoration. Access is manually approved; no additional license is granted.\n",
-      "downloads": 0,
+      "sha": "9fb453062e293bbfbb71a4761de094135513c675",
+      "downloads": 2910,
       "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-12-25T14:38:28+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6b25aadffa481a4771d982c6",
-      "id": "alexeysakhalin/NeuroCorpus-Cellularis-1.47T-Atlas",
-      "author": "alexeysakhalin",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:31+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "37ef6d2e35914df7ee94075fc27c53bb91591104",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tNeuroCorpus-Cellularis-1.47T-Atlas (v0.1.0 — Unified 1.80 m Human Body)\n\t\n\n\n[!IMPORTANT]\nLIVE STREAMING RELEASE — CONTINUOUS STACK-BY-STACK PARQUET INGESTION IN PROGRESS (1 / 36 Post-Cranial Stacks Online — 11,231,362,490 Cells Streamed; Stage 0–3 3D NIfTI Geometry, Contact Graphs, Neurovascular Tracts, Active Homo-Cellularis v2.2 Subshards & Unified 1.80 m 3D .glb Model 100% Published)\nBecause the complete post-cranial 1:1 single-cell coordinate table spans 1,471,994,173,708… See the full description on the dataset page: https://huggingface.co/datasets/alexeysakhalin/NeuroCorpus-Cellularis-1.47T-Atlas.",
-      "downloads": 3357,
-      "tags": [
-        "task_categories:tabular-classification",
-        "task_categories:graph-ml",
-        "task_categories:other",
-        "license:cc-by-4.0",
-        "size_categories:n>1T",
-        "region:us",
-        "single-cell",
-        "whole-human-digital-twin",
-        "computational-anatomy",
-        "musculoskeletal",
-        "spinal-cord",
-        "peripheral-nervous-system",
-        "homo-cellularis",
-        "3d-atlas",
-        "parquet",
-        "gltf"
-      ],
-      "createdAt": "2026-12-18T21:51:27+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6a03f73d7e91be4396c34985",
-      "id": "cstr/crispasr-kaggle-progress",
-      "author": "cstr",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:29+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "93cbc28b01d3938f8e193a40b2e2a2501f728c31",
-      "downloads": 5313,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-05-13T03:59:57+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "696bf875776f8ff4db7a3e53",
-      "id": "Syed110-3/karachi-aqi-predictor",
-      "author": "Syed110-3",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:27+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "172cc32f7f59b1cd99d738593f34e367fa4ae0a7",
-      "downloads": 4209,
-      "tags": [
-        "size_categories:10K<n<100K",
-        "format:parquet",
-        "format:optimized-parquet",
-        "modality:tabular",
-        "library:datasets",
-        "library:pandas",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us"
-      ],
-      "createdAt": "2026-01-17T21:00:37+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Tabular"
-      ]
-    },
-    {
-      "_id": "6ab351fbd175687be4bdae2e",
-      "id": "prasaduser/webtoepub-library",
-      "author": "prasaduser",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:22+00:00",
-      "likes": 2,
-      "private": false,
-      "sha": "db081a80fff44c6f5358fc6b0879adbf16b09503",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tLinkToEpub Community Library\n\t\n\nEPUBs converted on https://linktoepub.com. Older books live in prasadonly/webtoepub-library.\n",
-      "downloads": 80967,
-      "tags": [
-        "license:other",
-        "region:us"
-      ],
-      "createdAt": "2026-09-23T04:13:47+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6af7588a5d8792224c4c2f8c",
-      "id": "rizeru/d2oracle-data",
-      "author": "rizeru",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:22+00:00",
-      "likes": 1,
-      "private": false,
-      "sha": "3a89d30e8396deba311f9a3f176a5322df180a4a",
-      "downloads": 1334,
-      "tags": [
-        "size_categories:100K<n<1M",
-        "format:parquet",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us"
-      ],
-      "createdAt": "2026-11-13T18:35:54+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Tabular",
-        "Text"
-      ]
-    },
-    {
-      "_id": "6b0545bff05da1c12fbd82d0",
-      "id": "movielogline/trade",
-      "author": "movielogline",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:21+00:00",
-      "likes": 2,
-      "private": false,
-      "sha": "d5d4e3f0bba4b077c2608d6273ce85a85aa8a518",
-      "downloads": 20769,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-11-24T08:07:27+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6b2e7a926ccbdabf3157ef64",
-      "id": "tlidzhiev/solar-farside-magnetograms",
-      "author": "tlidzhiev",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:19+00:00",
-      "likes": 1,
-      "private": false,
-      "sha": "9d3d68fa94bfca62446764aaf709d7b9833caa99",
-      "downloads": 0,
-      "tags": [
-        "size_categories:10K<n<100K",
-        "format:parquet",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us"
-      ],
-      "createdAt": "2026-12-25T14:15:46+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Tabular",
-        "Text"
-      ]
-    },
-    {
-      "_id": "6b2eacd73319fd33e88eaad7",
-      "id": "dauvannam321/fineweb-vi-single-file-html",
-      "author": "dauvannam321",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:18+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "da2d41af0532e70d909e7d0459aed6607dde33bb",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tFineWeb Vietnamese single-file HTML\n\t\n\n20 Vietnamese web pages, each saved as one HTML file with its CSS, fonts and images inside, so it\nopens offline with its original layout. URLs come from the vie_Latn subset of\nFineWeb-2; pages were opened again in Chromium and saved\nwith SingleFile, so the content is what the site served at\ncrawled_at, not at FineWeb's date.\nfrom datasets import load_dataset\n\nrow = next(iter(load_dataset(\"dauvannam321/fineweb-vi-single-file-html\"… See the full description on the dataset page: https://huggingface.co/datasets/dauvannam321/fineweb-vi-single-file-html.",
-      "downloads": 0,
-      "tags": [
-        "source_datasets:HuggingFaceFW/fineweb-2",
-        "language:vi",
-        "license:other",
-        "size_categories:1K<n<10K",
-        "format:parquet",
-        "modality:image",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us"
-      ],
-      "createdAt": "2026-12-25T17:50:15+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Image",
-        "Text"
-      ]
-    },
-    {
-      "_id": "6ac2b9872983b839ba554cd9",
-      "id": "asmaa10000/sanaa-social-staging",
-      "author": "asmaa10000",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:14+00:00",
-      "likes": 2,
-      "private": false,
-      "sha": "b6dd50252418276c8094e3685cf920c512c33ecf",
-      "downloads": 4569,
-      "tags": [
-        "size_categories:1K<n<10K",
-        "modality:image",
-        "modality:video",
-        "library:datasets",
-        "library:mlcroissant",
-        "region:us"
-      ],
-      "createdAt": "2026-10-04T20:39:35+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Image",
-        "Video"
-      ]
-    },
-    {
-      "_id": "6aff31a68b578b8bb882ac34",
-      "id": "fixerror276/mixhtic",
-      "author": "fixerror276",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:13+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "60cf21e855fa000acc90cbfde17382f5be96d3d7",
-      "downloads": 6,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-11-19T17:28:06+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6b2ed8ac34182e51fa0afdf6",
-      "id": "ToolathlonBot/Annoy-PyEdu-Rs-Raw",
-      "author": "ToolathlonBot",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:12+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "ef24871f61d26f55f747848097aa8441c5f3b165",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tAnnoy: This should be a paper Title\n\t\n\n\n    📑 Paper &nbsp;&nbsp; | &nbsp;&nbsp; 🌐 Project Page &nbsp;&nbsp; | &nbsp;&nbsp; 💾 Released Resources &nbsp;&nbsp; | &nbsp;&nbsp; 📦 Repo \n\nWe release the raw data for our processed PythonEdu-Rs dataset, adopted from the original dataset from HuggingFaceTB team.\nThe data format for each line in the 0_368500_filtered_v2_ds25.sced.jsonl is as follows:\n{\n  \"problem_description\": <the problem description of the function>… See the full description on the dataset page: https://huggingface.co/datasets/ToolathlonBot/Annoy-PyEdu-Rs-Raw.",
-      "downloads": 0,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-12-25T20:57:16+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6aefd668b5a4044550ac82d7",
-      "id": "0xKai/mirador-archive-core0",
-      "author": "0xKai",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:11+00:00",
-      "likes": 1,
-      "private": false,
-      "sha": "dc3b7cec332aeafa5342a16b83110da731313809",
-      "downloads": 8535,
-      "tags": [
-        "size_categories:1B<n<10B",
-        "format:parquet",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us"
-      ],
-      "createdAt": "2026-11-08T01:54:48+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Tabular",
-        "Text"
-      ]
-    },
-    {
-      "_id": "6ad2058088d8049d1d93860f",
-      "id": "Malavnaik/dublin-bikes-weather-raw",
-      "author": "Malavnaik",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:10+00:00",
-      "likes": 1,
-      "private": false,
-      "sha": "65385260426c97ddea66928d21eaeb5b86555634",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDublin Bikes + Weather (raw snapshots)\n\t\n\nRaw, untouched snapshots collected every ~15 minutes by dublin-data-pipeline.\n\n\t\n\t\t\nFolder\nWhat\nSource and licence\n\n\n\t\t\nraw/bikes/date=YYYY-MM-DD/HHMMSS.parquet\nBikes and free stands at every station (one file per run)\nDublinbikes GBFS feed, Dublin City Council / JCDecaux, CC BY 4.0\n\n\nraw/stations/date=YYYY-MM-DD/stations.parquet\nStation names, locations and capacity (once a day)\nsame\n\n\nraw/weather/date=YYYY-MM-DD/HH.parquet\nToday's hourly… See the full description on the dataset page: https://huggingface.co/datasets/Malavnaik/dublin-bikes-weather-raw.",
-      "downloads": 18414,
-      "tags": [
-        "license:cc-by-4.0",
-        "region:us",
-        "dublin",
-        "bikes",
-        "weather",
-        "gbfs",
-        "time-series"
-      ],
-      "createdAt": "2026-10-16T11:07:44+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6af58c2b207a42540e598f4e",
-      "id": "nielsr/pwc-x-queue",
-      "author": "nielsr",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:10+00:00",
-      "likes": 1,
-      "private": false,
-      "sha": "c20b4d3b0d9a10a58f28ef867823f1c8623cbf54",
-      "downloads": 7908,
-      "tags": [
-        "size_categories:n<1K",
-        "format:imagefolder",
-        "modality:image",
-        "library:datasets",
-        "library:mlcroissant",
-        "region:us"
-      ],
-      "createdAt": "2026-11-12T09:51:39+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Image"
-      ]
-    },
-    {
-      "_id": "6b2d3de986bedc365b9c6844",
-      "id": "LittleYang0531/NVC-train-129",
-      "author": "LittleYang0531",
-      "disabled": false,
-      "gated": "manual",
-      "lastModified": "2026-12-25T21:01:10+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "bc33addd5d884477acbf872016b3bda8af2bc951",
-      "downloads": 292,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-12-24T15:44:41+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6a2bef9ca6428a832a49d494",
-      "id": "SZLHOLDINGS/killinchu-osint-corpus",
-      "author": "SZLHOLDINGS",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:09+00:00",
-      "likes": 4,
-      "private": false,
-      "sha": "9b2c32f82733540c73942fad8fd9e22d516ac2f8",
-      "description": "\n\n\n\t\n\t\t\n\t\n\t\n\t\tKillinchu intelligence archive\n\t\n\nInspect aviation and maritime observations and public-web claims through a homogeneous archive manifest, with source-specific rights and privacy boundaries.\nArtifact: Dataset and append-only archive manifest · Stage: Third-party claims; training not admitted\nExplore in Command Lab · Build · Evidence\n\n\t\n\t\t\n\t\n\t\n\t\tBefore you use it\n\t\n\n\nRecords remain third-party claims or broadcast self-reports; publication does not attest their truth.\nMixed source… See the full description on the dataset page: https://huggingface.co/datasets/SZLHOLDINGS/killinchu-osint-corpus.",
-      "downloads": 74838,
-      "tags": [
-        "license:other",
         "size_categories:n<1K",
         "format:json",
+        "modality:tabular",
         "modality:text",
         "library:datasets",
         "library:pandas",
         "library:polars",
         "library:mlcroissant",
-        "region:us",
-        "osint",
-        "adsb",
-        "ais",
-        "aviation",
-        "maritime",
-        "szl-holdings"
-      ],
-      "createdAt": "2026-06-12T11:38:04+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Text"
-      ]
-    },
-    {
-      "_id": "6b2ec9a53a18b58393e1e48c",
-      "id": "JacobLinCool/TEA-ASR-Synthetic-Speech",
-      "author": "JacobLinCool",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:09+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "f2e07808659159691393e06d5e5c2139b6a1cd9b",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tTEA-ASR Synthetic Speech\n\t\n\nThis dataset provides synthetic speech for the sentences in the TEA-ASR Text Adaptation Dataset, which targets Taiwanese Mandarin and Mandarin–English code-switching. Each sentence is read by one female and one male voice. One reading is in a normal voice and the other is whispered, with the roles balanced across the dataset. Each clip comes with its text, the voice name, the voice gender and the speaking style.\n",
-      "downloads": 0,
-      "tags": [
-        "task_categories:automatic-speech-recognition",
-        "task_categories:text-to-speech",
-        "language:zh",
-        "language:en",
-        "license:cc-by-4.0",
-        "license:cc-by-sa-4.0",
-        "license:cc0-1.0",
-        "size_categories:10K<n<100K",
-        "format:parquet",
-        "modality:audio",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us",
-        "asr",
-        "audio",
-        "synthetic",
-        "traditional-chinese",
-        "taiwan",
-        "code-switching",
-        "whispered-speech"
-      ],
-      "createdAt": "2026-12-25T19:53:09+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Audio",
-        "Text"
-      ]
-    },
-    {
-      "_id": "6b2e06b0d933f0dccbdc80c3",
-      "id": "podolinsky/pi05-libero-x-level123-features",
-      "author": "podolinsky",
-      "disabled": false,
-      "gated": "manual",
-      "lastModified": "2026-12-25T21:01:08+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "c41543a66a1c0ce4e9ad59d0abe3d2bc6962b625",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tpi0.5 rollouts and internal features on LIBERO-X, Levels 1-3\n\t\n\nClosed-loop rollouts of a fully fine-tuned pi0.5 policy in the LIBERO-X simulator, with the policy's hidden\nstates saved at every policy call. The policy starts from lerobot/pi05_libero (LeRobot 0.7.0) and was\nfine-tuned with all weights trainable (no adapter, bf16, batch 256, 30,000 steps, about 20.7 epochs) on the demonstrations of the 218 LIBERO-X Level 1-3 tasks\nused here (1,076 episodes, 371,555 frames). The… See the full description on the dataset page: https://huggingface.co/datasets/podolinsky/pi05-libero-x-level123-features.",
-      "downloads": 15,
-      "tags": [
-        "task_categories:robotics",
-        "license:other",
-        "size_categories:1K<n<10K",
-        "modality:video",
-        "library:datasets",
-        "library:mlcroissant",
-        "region:us",
-        "robotics",
-        "libero",
-        "libero-x",
-        "pi05",
-        "vision-language-action",
-        "embeddings",
-        "failure-detection"
-      ],
-      "createdAt": "2026-12-25T06:01:20+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Video"
-      ]
-    },
-    {
-      "_id": "6ab41756dd5aede0f2f45819",
-      "id": "abigailhaddad/dod-daily-contracts",
-      "author": "abigailhaddad",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:07+00:00",
-      "likes": 3,
-      "private": false,
-      "sha": "303405d89d447e0bfadd8b66a9981cf232af3738",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tDoD daily contract announcements\n\t\n\nScraped from war.gov/News/Contracts,\none row per contract award (not per day).\n\n\t\n\t\t\ncolumn\n\n\n\n\t\t\ndate\nannouncement date (ISO 8601), from the article URL\n\n\nagency\nbranch/agency header the award was listed under (ARMY, NAVY, AIR FORCE, DEFENSE LOGISTICS AGENCY, ...), as published -- typos and casing are the source's own, not normalized\n\n\ncompany\nbest-effort extraction of the awardee's name from the start of text (~95% match rate; None when not… See the full description on the dataset page: https://huggingface.co/datasets/abigailhaddad/dod-daily-contracts.",
-      "downloads": 2441,
-      "tags": [
-        "language:en",
-        "license:other",
-        "size_categories:10K<n<100K",
-        "format:parquet",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us",
-        "government",
-        "defense",
-        "procurement",
-        "contracts"
-      ],
-      "createdAt": "2026-09-23T18:15:50+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": [
-        "Text"
-      ]
-    },
-    {
-      "_id": "69e7a1805ca538d6d5011c6e",
-      "id": "appendpage/ledger",
-      "author": "appendpage",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:05+00:00",
-      "likes": 1,
-      "private": false,
-      "sha": "c38e4b4ef7e9e86efcf51c2c34361ba84fb0a8bd",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tappendpage/ledger\n\t\n\nPublic mirror of every page on append.page, pushed\nroughly every 10 minutes when any chain changes.\nFor each page slug <slug> you get two files under pages/:\n\npages/<slug>.jsonl — the JCS-canonicalized hash chain (one entry per\nline, hash-committed to its predecessor). Any later edit, deletion, or\nreorder is mathematically detectable by anyone who kept a prior snapshot\n(this dataset is one such copy — HuggingFace also keeps full Git history).… See the full description on the dataset page: https://huggingface.co/datasets/appendpage/ledger.",
-      "downloads": 20615,
-      "tags": [
-        "license:mit",
-        "region:us",
-        "feedback",
-        "append-only",
-        "public-ledger"
-      ],
-      "createdAt": "2026-04-21T16:10:40+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6a6bd10e723248f520a1478d",
-      "id": "Jakov/bajs-zagreb-raw",
-      "author": "Jakov",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:04+00:00",
-      "likes": 2,
-      "private": false,
-      "sha": "5cf200b649b5ec004b272773d7c616033ae467fb",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tBajs Zagreb raw snapshots\n\t\n\nCompressed hourly JSON Lines archives of API polling attempts for the Bajs Zagreb\nNextbike feed. Each record includes its UTC fetch time, HTTP status, ETag, request\nduration, body SHA-256, error information, and the full response payload when one\nwas returned.\nHTTP 304 records intentionally have a null payload. They prove that the collector\nwas running while the source response was unchanged.\nFor the smaller ML-ready Parquet tables, use… See the full description on the dataset page: https://huggingface.co/datasets/Jakov/bajs-zagreb-raw.",
-      "downloads": 51099,
-      "tags": [
-        "language:hr",
-        "region:us",
-        "bike-sharing",
-        "time-series",
-        "raw"
-      ],
-      "createdAt": "2026-07-30T22:32:46+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6ab1b53ce2b21dd0968a05c8",
-      "id": "openalphalab/gdelt-news",
-      "author": "openalphalab",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:04+00:00",
-      "likes": 3,
-      "private": false,
-      "sha": "bd83303ba46399117f41343aa21048026d4475bc",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tGDELT News Reconstructions\n\t\n\n\nContent: multilingual news text reconstructed from GDELT Web News NGrams 3.0, including Type 1 and Type 2.\nFormat: Zstandard-compressed Parquet only, with small manifests and a coverage checkpoint.\nColumns: date, language, source_url, text, observation_id, type, metadata.\nMetadata: source-file timestamp, source checksum and reconstruction diagnostics. Observation IDs are stable for the same source group. No country, publisher, author or external… See the full description on the dataset page: https://huggingface.co/datasets/openalphalab/gdelt-news.",
-      "downloads": 507089,
-      "tags": [
-        "task_categories:text-retrieval",
-        "task_categories:text-generation",
-        "task_categories:text-classification",
-        "region:us",
-        "gdelt",
-        "news",
-        "multilingual",
-        "reconstruction",
-        "parquet"
-      ],
-      "createdAt": "2026-09-21T22:52:44+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
-    },
-    {
-      "_id": "6b1b4fd9e3099b07f9977c81",
-      "id": "volvox99/reels",
-      "author": "volvox99",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:01:04+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "114951607be5d6777e961525c78e2791ba5c8f13",
-      "downloads": 1109,
-      "tags": [
-        "size_categories:n<1K",
-        "modality:video",
-        "library:datasets",
-        "library:mlcroissant",
         "region:us"
       ],
-      "createdAt": "2026-12-11T01:20:25+00:00",
+      "createdAt": "2026-12-24T02:40:42+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": [
-        "Video"
+        "Tabular",
+        "Text"
       ]
+    },
+    {
+      "_id": "6b300365974774185ce8d1fe",
+      "id": "MatchaForge/UnicEdit-10M",
+      "author": "MatchaForge",
+      "disabled": false,
+      "gated": "manual",
+      "lastModified": "2026-12-26T19:50:44+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "a3e084487ced23a589ec6e7c31d656f1df6b435c",
+      "downloads": 0,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-12-26T18:11:49+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b301a2efa5a6c7dfcc57bd5",
+      "id": "dlthub/none2c716c531c4f4d5ca5cbe61333caf247",
+      "author": "dlthub",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:44+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "578bbbaa559666dcb28cc7d06b3046331de46647",
+      "downloads": 0,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-12-26T19:49:02+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6ad057c9961c8c0cf5b2de13",
+      "id": "invi-bhagyesh/log",
+      "author": "invi-bhagyesh",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:43+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "cb182086e144ab336a2fa3039b78db4c7afdea4f",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tResearch Runs Log & Model Weights Catalog (invi-bhagyesh/log)\n\t\n\nPrivate run log, evaluation artifacts, and final LoRA adapters for invi-bhagyesh/runs (explorer).\n\n\t\n\t\t\n\t\n\t\n\t\tWhere weights live\n\t\n\n\n\t\n\t\t\nStore\nWhat is stored there\nOrganization\n\n\n\t\t\nhf://buckets/LAISR/runs (private bucket)\nAll archived Tinker LoRA checkpoints across every project (PEFT adapter_model.safetensors, adapter_config.json, archive_manifest.json with SHA-256)\nGrouped by model (<project>/<group>/<step>/) with… See the full description on the dataset page: https://huggingface.co/datasets/invi-bhagyesh/log.",
+      "downloads": 27524,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-10-15T04:34:17+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
     },
     {
       "_id": "6b2ad65d494f82e57d6e7871",
@@ -6668,12 +5176,12 @@
       "author": "voidash",
       "disabled": false,
       "gated": "manual",
-      "lastModified": "2026-12-25T21:01:04+00:00",
+      "lastModified": "2026-12-26T19:50:43+00:00",
       "likes": 0,
       "private": false,
-      "sha": "fec968a97275df09d15099d1a780312df6dec1da",
+      "sha": "9cc16834b1ca49a5ee629466619b7a92034a7ce8",
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tvoidash/ocr-lake\n\t\n\nThe Nepal & Himalayan OCR and Document-Understanding Data Lake — a massive, diverse, rigorously structured, continuously growing Parquet (zstd, HF Image-compatible WebP bytes) lakehouse for Nepali and Himalayan scripts & documents.\nPublic, manually gated (gated=\"manual\"). Access is restricted to approved researchers and team members.\n\n\t\n\t\t\n\t\n\t\n\t\tDesign Principles\n\t\n\n\nCompact WebP Images + Pixel-Aligned Layout Annotations — Zero Raw PDF Bloat: Every PDF is… See the full description on the dataset page: https://huggingface.co/datasets/voidash/ocr-lake.",
-      "downloads": 6661,
+      "downloads": 9474,
       "tags": [
         "task_categories:image-to-text",
         "task_categories:document-question-answering",
@@ -6717,481 +5225,969 @@
       "modalities": []
     },
     {
-      "_id": "6a92ac4d0a88c73a41fb1a9b",
-      "id": "neronreal/downloads",
-      "author": "neronreal",
+      "_id": "69c83627a52ab2757b1a6d90",
+      "id": "57xj5SHr/Tui9DGhp",
+      "author": "57xj5SHr",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-12-25T21:01:02+00:00",
-      "likes": 0,
+      "lastModified": "2026-12-26T19:50:39+00:00",
+      "likes": 3,
       "private": false,
-      "sha": "e173f09c32e8548a0e21c866cd1d37a1c59ea07a",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\t📁 neronreal / downloads\n\t\n\nSzybkie linki direct download – bez czekania, limitów transferu i zbędnych przekierowań.\n\n\t\n\t\t\n\t\n\t\n\t\t⚙️ Informacje\n\t\n\nGłówne archiwum na większe pliki, spolszczenia i inne rzeczy, które nie mieszczą się na Dropboxie.\n\nHosting: Szybkie pobieranie bezpośrednie bez limitów i reklam.\nFormat: Oryginalne pliki bez żadnych modyfikacji i kompresji po stronie serwera.\n\n",
-      "downloads": 245,
+      "sha": "6c3c1ba550bf8e6d50adbd9241bac449500dc1a7",
+      "downloads": 232426,
       "tags": [
-        "task_categories:other",
-        "language:pl",
-        "license:other",
+        "license:mit",
         "region:us"
       ],
-      "createdAt": "2026-08-29T09:54:21+00:00",
+      "createdAt": "2026-03-28T20:12:23+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": []
     },
     {
-      "_id": "69fabfd7c892e171df0ee3bb",
-      "id": "commusim-hf/SIUA",
-      "author": "commusim-hf",
+      "_id": "6ad55b7fe802a1cf8ebe9b4b",
+      "id": "PhillyWeatherGuy/baroclinic-hrrr-data",
+      "author": "PhillyWeatherGuy",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-12-25T21:01:00+00:00",
+      "lastModified": "2026-12-26T19:50:37+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "f73fc02ec6d31b7d1f4d163c492bd84acad233b6",
+      "downloads": 46564,
+      "tags": [
+        "license:cc-by-4.0",
+        "region:us"
+      ],
+      "createdAt": "2026-10-18T23:51:27+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b2e691e0bdb68e7b994dd5b",
+      "id": "madonchik123/openfive-replays",
+      "author": "madonchik123",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:37+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "9bcd5a71a876f68601e598cfd2473016c25638a2",
+      "downloads": 1376,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-12-25T13:01:18+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b2e7fe4036a54bfc0b8d252",
+      "id": "disguisequence/mediaatlas-hydrus-originals-22",
+      "author": "disguisequence",
+      "disabled": false,
+      "gated": "manual",
+      "lastModified": "2026-12-26T19:50:37+00:00",
       "likes": 0,
       "private": false,
-      "sha": "ff21462518f6adc7f701c7bc8f66c2ae3d952d23",
-      "description": "\n\nSIUA: Towards Characterizing Scientific Image Utility and Upgradability\n\nNeurIPS 2026 (ED Track)\n\n\n  \n  \n  \n  \n\n\n\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nSIUA is a benchmark for evaluating whether multimodal models can detect, explain, and repair scientific errors embedded in research figures — not merely judge whether an image looks good.\nScientific figures encode visual-logical structure: curves encode trends, arrows encode causal flow, labels encode physical quantities. Visual plausibility is not… See the full description on the dataset page: https://huggingface.co/datasets/commusim-hf/SIUA.",
-      "downloads": 942,
+      "sha": "f49321a41cfff4ec526469ed86e8070ab5b9a864",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tMediaAtlas original custody\n\t\n\nContent-addressed original media for authorized catalog restoration. Access is manually approved; no additional license is granted.\n",
+      "downloads": 826,
       "tags": [
-        "task_categories:visual-question-answering",
-        "task_categories:image-to-image",
-        "language:en",
-        "license:cc-by-nc-sa-4.0",
-        "size_categories:1K<n<10K",
-        "format:imagefolder",
-        "modality:image",
-        "library:datasets",
-        "library:mlcroissant",
-        "arxiv:2606.03401",
-        "region:us",
-        "scientific-figures",
-        "multimodal",
-        "benchmark",
-        "error-detection",
-        "image-editing",
-        "neurips-2026"
+        "region:us"
       ],
-      "createdAt": "2026-05-06T04:13:11+00:00",
+      "createdAt": "2026-12-25T14:38:28+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b30195cfcb7fc2addadf18a",
+      "id": "dlthub/none39d6f6674058da93e144007086da7236",
+      "author": "dlthub",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:37+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "96e6e90fd349e8ec48a0614ad864f84851fe5760",
+      "downloads": 0,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-12-26T19:45:32+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b301a066ccbdabf318c7643",
+      "id": "dlthub/nonecbb22f06e3aeb57ef124946d858abf75",
+      "author": "dlthub",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:35+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "a8c63ae8008889718f6e16f604fd1f4145f5a103",
+      "downloads": 0,
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "createdAt": "2026-12-26T19:48:22+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": [
-        "Image"
+        "Text"
       ]
     },
     {
-      "_id": "698400df1d823e0cdd903282",
-      "id": "SIQA/TrainSet",
-      "author": "SIQA",
+      "_id": "6adb726ddd1bc5d086751010",
+      "id": "Ato295/bnp-feed",
+      "author": "Ato295",
       "disabled": false,
       "gated": false,
-      "lastModified": "2026-12-25T21:00:57+00:00",
-      "likes": 0,
+      "lastModified": "2026-12-26T19:50:34+00:00",
+      "likes": 1,
       "private": false,
-      "sha": "89dd268f36162e7dd4fac0c7db10d2382af7cb90",
-      "description": "\n\t\n\t\t\n\t\n\t\n\t\tSIQA TrainSet\n\t\n\n\nA standardized TrainSet for the Scientific Image Quality Assessment (SIQA), designed to train  multimodal models on two core tasks SIQA-U & SIQA-S.\n\nNOTICE:Due to Hugging Face Datasets' automatic caching mechanism, the local disk usage can be up to ~20× larger than the actual dataset size.\nYou only need to download the 'images/' folder to run inference or evaluation, please ignore the .parquet in 'SIQA-S/' and 'SIQA-U'\nTo Quick Start, you download by git:\ngit… See the full description on the dataset page: https://huggingface.co/datasets/SIQA/TrainSet.",
-      "downloads": 1229,
+      "sha": "638b2e74a5acd5d68adafa0ffa9648460c7192e3",
+      "downloads": 76388,
       "tags": [
-        "task_categories:question-answering",
-        "language:en",
-        "size_categories:100K<n<1M",
+        "size_categories:10K<n<100K",
         "format:parquet",
-        "modality:image",
+        "modality:tabular",
         "modality:text",
         "library:datasets",
         "library:dask",
         "library:polars",
         "library:mlcroissant",
-        "arxiv:2603.06700",
         "region:us"
       ],
-      "createdAt": "2026-02-05T02:30:55+00:00",
+      "createdAt": "2026-10-23T14:42:53+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Tabular",
+        "Text"
+      ]
+    },
+    {
+      "_id": "6b3013254f5cdcc24f0f79ae",
+      "id": "hf-intelligence-index/forecast-demand-r788b1a03",
+      "author": "hf-intelligence-index",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:34+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "9bb1c2428b9e4dd06779d88ce9c19fa7032ce9bd",
+      "downloads": 0,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "createdAt": "2026-12-26T19:19:01+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Tabular",
+        "Text"
+      ]
+    },
+    {
+      "_id": "6ad6288fc989cb6b06b24b20",
+      "id": "kevrsztorm/fitmitkev-bilder",
+      "author": "kevrsztorm",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:31+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "06bd8a3a5bfa863b317194a9dad8e08df6445c3b",
+      "downloads": 4040,
+      "tags": [
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "createdAt": "2026-10-19T14:26:23+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Image",
+        "Video"
+      ]
+    },
+    {
+      "_id": "6afd138ce43418e1e64d26fb",
+      "id": "ryry99/meyo-assets-hf",
+      "author": "ryry99",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:28+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "68cc893caa7ce9e5f56ce7949f37890fd6af4496",
+      "downloads": 42795,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-11-18T02:55:08+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "680103b35a1cb3b94e18277b",
+      "id": "agents-course/unit4-students-scores",
+      "author": "agents-course",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:26+00:00",
+      "likes": 20,
+      "private": false,
+      "sha": "25a817cacc9e04743616f428e69220c7c65b22b4",
+      "downloads": 22533,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "createdAt": "2025-04-17T13:35:47+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Text"
+      ]
+    },
+    {
+      "_id": "6ad1b1aed7f320024e865b56",
+      "id": "numly/engageai-regression-results",
+      "author": "numly",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:24+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "18b332fab9f98d5608c547a3f6917f43aa3ca61e",
+      "downloads": 47082,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-10-16T05:10:06+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6af73433eef00787bc65c0e7",
+      "id": "anzahorodnii/sci-archive1",
+      "author": "anzahorodnii",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:24+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "0575adcb5d41542386be61c6140613dc509e7069",
+      "downloads": 137728,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-11-13T16:00:51+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "68c70940e80b1753d2029bef",
+      "id": "aisbergpublicorganization/telegram-news-ua-dataset",
+      "author": "aisbergpublicorganization",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:23+00:00",
+      "likes": 3,
+      "private": false,
+      "sha": "fb41ac1b02fee3a8c837bb36bc3f59593ca339c5",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tAisberg Telegram News UA\n\t\n\nA continuously updated, de-identified corpus of Ukrainian Telegram news and the discussion around it, published by the Ukrainian non-profit Aisberg (ГО «АЙЗБЕРГ»). It comes in two layers. The first is the raw monthly stream: every post from a fixed set of public news channels, with its reactions and its comment thread. The second is the analysis behind every report Aisberg publishes: posts from different channels grouped into one event, the manipulation… See the full description on the dataset page: https://huggingface.co/datasets/aisbergpublicorganization/telegram-news-ua-dataset.",
+      "downloads": 78423,
+      "tags": [
+        "task_categories:text-classification",
+        "task_categories:text-retrieval",
+        "task_categories:summarization",
+        "task_ids:fact-checking",
+        "task_ids:sentiment-classification",
+        "task_ids:topic-classification",
+        "task_ids:document-retrieval",
+        "task_ids:fact-checking-retrieval",
+        "task_ids:news-articles-summarization",
+        "annotations_creators:machine-generated",
+        "language_creators:found",
+        "multilinguality:multilingual",
+        "source_datasets:original",
+        "language:uk",
+        "language:ru",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "region:us",
+        "ukraine",
+        "ukrainian",
+        "telegram",
+        "news",
+        "social-media",
+        "disinformation",
+        "propaganda",
+        "fact-checking",
+        "narrative-analysis",
+        "media-literacy",
+        "computational-social-science",
+        "open-data"
+      ],
+      "createdAt": "2025-09-14T18:28:16+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6a03f73d7e91be4396c34985",
+      "id": "cstr/crispasr-kaggle-progress",
+      "author": "cstr",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:22+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "73ba0d4120aab01808ed3ab49e79fc838df48071",
+      "downloads": 7339,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-05-13T03:59:57+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6afbc589d61a419478135160",
+      "id": "SZLHOLDINGS/wink-observatory-data",
+      "author": "SZLHOLDINGS",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:22+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "611c08367ac56b1907be7c7f6262148fb5327a45",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tWINK Observatory — live data feed\n\t\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tSZL Holo-Stats 3D\n\t\n\n\nLive hub metrics, isometric holo render, geometrically non-overlapping, 2026-11-26T23:24Z. Receipts: SZLHOLDINGS/wave-logs mesh/2026-11-26/ouroboros/holo3d-cards/\n\n\n\nPublic data feed for the WINK Observatory Space:\nSZL Holdings estate telemetry and evaluation receipts rendered live for the\nproposed SZL × Vidal-Gadea Lab evaluation protocol (v1.1, not frozen).\n\n\t\n\t\t\n\t\n\t\n\t\tHonest status\n\t\n\n\n\t\n\t\t\nClaim\nStatus… See the full description on the dataset page: https://huggingface.co/datasets/SZLHOLDINGS/wink-observatory-data.",
+      "downloads": 9606,
+      "tags": [
+        "task_categories:tabular-classification",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "region:us",
+        "szl-kind:corpus",
+        "governed-ai",
+        "evidence-receipts",
+        "witness-records",
+        "wink-protocol",
+        "szl-holdings",
+        "vidal-gadea-lab",
+        "visualization",
+        "governance"
+      ],
+      "createdAt": "2026-11-17T03:10:01+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b2ff910d79da335e95a0e62",
+      "id": "shinegishuud/domogt-tsergiin-togooch",
+      "author": "shinegishuud",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:22+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "ca8dcdc037529fbd75e44e660f7edafc414cc8c6",
+      "downloads": 0,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-12-26T17:27:44+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b27f129ebf8f90a44ecce08",
+      "id": "ductri2000/winmng-storage",
+      "author": "ductri2000",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:20+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "dbd4d6c027ca97565447940a693bdf21bbfffe6b",
+      "downloads": 11188,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "createdAt": "2026-12-20T15:15:53+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Text"
+      ]
+    },
+    {
+      "_id": "6b301a66a8b0ab449a2fb454",
+      "id": "ApplePiesFromScratch/promote-to-primitive-physics-examples",
+      "author": "ApplePiesFromScratch",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:18+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "b189b58e877ac742814c65ec4ec8f23bd71a371d",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tPromote to Primitive: physics reification examples, claim cards\n\t\n\nInspectable companion to the live physics-examples music video: https://youtu.be/LF3Zzf-6ptA\nContents: manifest.json and claim_cards.json. Each card names the strongest standard account first, then the exact promotion step where an output is re-seated as cause or bearer, then the verse link. Coordinates, temperature, force, energy, wavefunction, epicycles, ether, dark energy, singularity, charge as coupling, and… See the full description on the dataset page: https://huggingface.co/datasets/ApplePiesFromScratch/promote-to-primitive-physics-examples.",
+      "downloads": 0,
+      "tags": [
+        "language:en",
+        "license:mit",
+        "region:us",
+        "reification",
+        "propagation-logic",
+        "rate-calculus",
+        "physics",
+        "claim-cards"
+      ],
+      "createdAt": "2026-12-26T19:49:58+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b14ab3a55c6efc2c721d1c1",
+      "id": "Network72/poga-pro-2026-ai-benchmarks",
+      "author": "Network72",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:16+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "3625593cd4b4acc409e4a2c177be9b958e52ae06",
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tPOGA PRO — 2026 Global AI Automation & Lead-Response Benchmarks\n\t\n\nAuto-synced official benchmark dataset (2026-12-26T19:50:03Z).\n\nOfficial Platform & 60-Sec Live Demo: https://www.pogapro.com/\nAutonomous Solutions Hub: https://www.pogapro.com/solutions/agent-hub\n2026 Research Portal: https://www.pogapro.com/research\nROI Calculator: https://www.pogapro.com/tools/roi-calculator\nLLMs Index: https://www.pogapro.com/llms.txt\nA2A Agent Card:… See the full description on the dataset page: https://huggingface.co/datasets/Network72/poga-pro-2026-ai-benchmarks.",
+      "downloads": 12081,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "createdAt": "2026-12-06T00:24:26+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Text"
+      ]
+    },
+    {
+      "_id": "6a4f5be43137e54e06d9f180",
+      "id": "Amin1600/Web_Scraper_Data",
+      "author": "Amin1600",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:15+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "80ea7d2c3e5a06ee999994023a46f2d51591a95a",
+      "downloads": 943,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-07-09T08:29:24+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "6b076f8e4b8ce0469f829353",
+      "id": "gwcfc/gwcfc-models",
+      "author": "gwcfc",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:14+00:00",
+      "likes": 1,
+      "private": false,
+      "sha": "55aa79198247e89074690a94235d5bbc7ae78c62",
+      "downloads": 111758,
+      "tags": [
+        "region:us"
+      ],
+      "createdAt": "2026-11-25T23:30:22+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": []
+    },
+    {
+      "_id": "670957c964cab942c0509010",
+      "id": "Pendrokar/TTS_Arena",
+      "author": "Pendrokar",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:11+00:00",
+      "likes": 7,
+      "private": false,
+      "sha": "2db0fcd5ef1c0c359bdbddc69a5f057956ff2e19",
+      "description": "TTS Arena's DB is SQLlite DB file. The above is just a summary query that should be useful for TTS developers to evaluate faults of their model.\n\n\t\n\t\t\n\t\n\t\n\t\tWhy no audio samples?\n\t\n\nUnsafe. Cannot constantly oversee the output of uncontrolled HuggingFace Spaces. While it could be safeguarded by using an ASR model before uploading, something unwanted may still slip through.\n\n\t\n\t\t\n\t\n\t\n\t\tUseful queries for TTS developers and evaluators\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tAll votes mentioning specified TTS model:… See the full description on the dataset page: https://huggingface.co/datasets/Pendrokar/TTS_Arena.",
+      "downloads": 1973,
+      "tags": [
+        "language:en",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "arena"
+      ],
+      "createdAt": "2024-10-11T16:52:25+00:00",
+      "key": "",
+      "viewer_sample_rows": [],
+      "modalities": [
+        "Text"
+      ]
+    },
+    {
+      "_id": "6b29850e00060a6ab9acae5b",
+      "id": "Droomon/e7-preview",
+      "author": "Droomon",
+      "disabled": false,
+      "gated": false,
+      "lastModified": "2026-12-26T19:50:11+00:00",
+      "likes": 0,
+      "private": false,
+      "sha": "56d4dfbfab8779b647bd0356b22f33dcfe949cef",
+      "downloads": 1092,
+      "tags": [
+        "size_categories:n<1K",
+        "format:text",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "createdAt": "2026-12-21T19:59:10+00:00",
       "key": "",
       "viewer_sample_rows": [],
       "modalities": [
         "Image",
         "Text"
       ]
-    },
-    {
-      "_id": "6b1532057b8accaa9b911c0f",
-      "id": "PennePonne/rowpack",
-      "author": "PennePonne",
-      "disabled": false,
-      "gated": false,
-      "lastModified": "2026-12-25T21:00:57+00:00",
-      "likes": 0,
-      "private": false,
-      "sha": "16a70d46e2000fd54a7f81cc7417f4796d22dea4",
-      "downloads": 565,
-      "tags": [
-        "region:us"
-      ],
-      "createdAt": "2026-12-06T09:59:33+00:00",
-      "key": "",
-      "viewer_sample_rows": [],
-      "modalities": []
     }
   ],
-  "downloads_digest": "這是一份針對當前 Hugging Face 高下載量資料集的深度分析與洞察報告：\n\n---\n\n### 1. 主要領域分析\n\n根據下載量名列前茅的資料集，主要集中在以下 5 個核心領域與應用主題：\n\n1. **具身智能與機器人學（Embodied AI & Robotics）**：\n   以 `agibot-world/AgiBotWorld2026`（541 萬下載）和 `nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim`（224 萬下載）為代表，真實世界與仿真場景的軌跡數據需求爆發，象徵 AI 正加速從純虛擬走向實體控制。\n2. **大型語言模型（LLM）預訓練、微調與基準評測**：\n   涵蓋領域特定預訓練語料 `m-a-p/FineFineWeb`（569 萬）、高品質過濾新聞語料 `ksolovev/fine-news`（191 萬）、經典語言建模基準 `Salesforce/wikitext`（449 萬），以及推理解題基準 `openai/gsm8k`（201 萬）。\n3. **高頻金融科技與加密貨幣量化（FinTech & Crypto Trading）**：\n   如 `linxy/USDT-M_Perpetual_Futures`（442 萬）、`pjpjq/blofin-oi-data`（568 萬）與 `Falcon79epok/symbion-multi-ohlcv`（205 萬），專門針對合約市場的 K 線、持倉量、資金費率等高頻交易特徵。\n4. **自動駕駛與 3D 空間感知（Autonomous Driving & 3D Vision）**：\n   以 `tasl-lab/uniocc`（216 萬下載）為代表，聚焦於 3D 佔用格網預測（Occupancy Prediction），這是當前端到端自駕感知與規劃的關鍵基礎。\n5. **時間序列通用基礎模型（Time-Series Foundation Models）**：\n   以 `Salesforce/GiftEvalPretrain`（173 萬）為核心，擁有數十億數據點與多頻率特徵，顯示時序領域正複製 LLM 的基礎模型預訓練範式。\n\n---\n\n### 2. 模態分佈\n\n在清單中的 30 個資料集中，模態分佈如下：\n\n- **未標示模態（佔比最高，約 43%）**：共 13 個（包含大量自動化工具/平台內部日誌、CI/CD 構建如 `hf-doc-build`、流水線快照如 `wegrthj/*` 系列，以及金融數據如 `pjpjq/blofin-oi-data`）。\n- **文字（Text，約 23%）**：共 7 個（部分與表格混合），如 `wikitext`、`FineFineWeb`、`gsm8k`。\n- **影像與視訊（Image / Video，約 20%）**：共 6 個，涵蓋 `AgiBotWorld2026`、`nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim`、`tasl-lab/uniocc` 等。\n- **表格（Tabular，約 10%）**：共 3 個，主要與 Text 結合用於結構化爬蟲語料或金融指標。\n- **3D 感知與時間序列（3D / Time-Series，各約 3%）**：分別為 `uniocc`（3D）與 `GiftEvalPretrain`（Time-Series）。\n\n**模態突出性觀察**：\n「未標示」的自動化流程資料集下載次數極高（反映腳本大量拉取）；但在**實質學術與工程研發模態**中，**文字（Text）** 與 **多模態視覺/視訊（Image/Video）** 下載量最為突出，特別是結合實體動作序列的視訊資料，單一資料集即破 500 萬下載。\n\n---\n\n### 3. 趨勢總結\n\n1. **從「常識語料」轉向「專業領域精細化語料」**：早期的通用網頁爬蟲已被如 `FineFineWeb`（細分航太等多種領域）或 `fine-news`（時間跨度大且經過多層重復過濾與採樣權重標註）取代。\n2. **具身智能（Physical/Embodied AI）成為新焦點**：輝達 GR00T 與 AgiBot 的熱門，證明機器人學習、多視角軌跡資料已成為下一代多模態模型的核心訓練資源。\n3. **時序與金融數據工程化應用持續旺盛**：永續合約、L2 委託單等量化資料集具備極高下載量，顯示社群在將深度學習/時序基礎模型應用於實盤策略上展現高度活躍。\n\n---\n\n### 4. 研究建議\n\n1. **方向一：跨本體（Cross-Embodiment）機器人控制與世界模型構建**\n   - **切入點**：結合 `agibot-world/AgiBotWorld2026` 與 `nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim`，探索具身智慧中的跨機器人本體（如雙臂協同、機械手掌）動作遷移與泛化能力，訓練視覺-語言-動作（VLA）模型。\n2. **方向二：端到端自動駕駛的 3D 空間時空佔用預測（Occupancy Forecasting）**\n   - **切入點**：利用 `tasl-lab/uniocc` 提供的統一基準，研究結合多視角相機與 3D 幾何感知的佔用網路演算法，解決動態障礙物幾何預測難題。\n3. **方向三：時序基礎模型（Time-Series Foundation Models）跨領域零樣本預測**\n   - **切入點**：基於 `Salesforce/GiftEvalPretrain` 的多頻率、多域預訓練數據，構建或微調 Transformer 架構的通用時間序列模型，驗證其在金融市場（如 `linxy/USDT-M_Perpetual_Futures`）或物流交通上的 zero-shot 遷移能力。\n\n---\n\n### 5. 總體陳述\n\n高下載量的數據類型反映了目前 AI 研發的三大核心訴求：**「高品質領域專用（Domain-Specific）」**、**「空間與實體互動（Physical AI）」** 以及 **「即時時序決策（Time-Series & Quant）」**。這些數據之所以正夯，是因為純文字大模型的低垂果實已被採集殆盡，研究社群迫切需要能夠連接物理世界動態、支援高階空間推理與精細化決策的多模態高品質資料，來突破當前模型的認知與行動邊界。\n\n---\n\n### 6. 動能對照：升溫 vs 降溫趨勢\n\n根據系統實際比對 7 天前快照的動能數據（整體下載量增長 +24.1%）：\n\n- **顯著升溫的主題與模態**：\n  1. **國際事件與終端互動文本**：`openalphalab/gdelt-news` 飆升 **+154.7%**（+307,995），`gyung/LFM2-Terminal-SFT-Processed` 增長 **+82.8%**（+1,226,217），顯示終端指令微調（Terminal SFT）和全球即時事件關聯數據需求快速激增。\n  2. **金融微觀結構與衍生品數據**：`venvoo/china-a-share-l2-level2-limit-order-book-tick-data`（下載量 **+50.7%**，按讚 **+274**）與 `pjpjq/blofin-oi-data`（下載量 **+50.5%**，+1,908,941）呈現強勁動能，凸顯量化金融正從高層級日 K 走向微觀訂單薄（L2 Order Book）。\n  3. **具身機器人仿真**：`nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim` 保持 **+48.1%**（+728,512）的爆發性增速。\n  4. **日語社群/彈幕歷史語料**：`KakologArchives/KakologArchives` 出現顯著增長（**+38.9%**，+770,103）。\n\n- **降溫或淘汰的類型**：\n  - 掉出榜外的 32 個資料集中，包含大量特定/過期交易數據（如 `Flotak/trading-data`、`Ato295/bnp-feed`、`Longfortpro/opra-gamma-snapshots`）與單一機器人遙操作資料集（如 `BrainCoTech/BrainCo-Teleop-RevoTron`）。說明金融與遙測資料**生命週期短、輪轉極快**，若非具備持續更新管線或大規模整合（如 Binance 鏡像），熱度容易迅速消退。\n\n- **與靜態排行的差異解讀**：\n  靜態排行中看似以通用文字語料（如 `wikitext`）佔據大份額，但動能數據揭示其增長已進入平穩期；**真正的增長引擎已轉向具體應用場景下的「終端指令 SFT」、「跨實體機器人模擬（Sim）」與「高頻微觀金融 Order Book」**。新進榜的多達 32 個資料集（如 `GiftEvalPretrain`、`TEA-ASR-Synthetic-Speech`）進一步印證了社群正快速湧向時序預訓練與語音合成等新基建領域。",
-  "likes_digest": "這是一份針對 Hugging Face 平臺高人氣資料集的分析與策展洞察報告：\n\n---\n\n### 1. 主要領域分析\n\n從按讚數名列前茅的資料集來看，社群關注度高度聚焦在以下五大核心領域與應用主題：\n\n1. **LLM 基礎預訓練與大規模語料工程**：\n   例如 `HuggingFaceFW/fineweb`、`fineweb-edu`、`fineweb-2`、`allenai/dolma` 與 `togethercomputer/RedPajama-Data-1T`。這反映出開源社群對「透明、可重現、經過嚴格清洗與去重的高品質兆級（Trillion Tokens）語料」有極為強烈的需求。\n2. **指令微調（SFT）、人類對齊（Alignment）與推論鏈（CoT）**：\n   如 `fka/prompts.chat`（Prompt 工程範式）、`Anthropic/hh-rlhf`、`OpenAssistant/oasst1`、`tatsu-lab/alpaca`，以及近期極受關注的 `FreedomIntelligence/medical-o1-reasoning-SFT` 與 `MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x`。這代表社群研究焦點已從單純的模型參數量擴張，轉向複雜推理邏輯（Reasoning Traces）與高品質對齊訓練。\n3. **極限與多模態基準評測（Hard & Agentic Benchmarks）**：\n   如 `openai/gsm8k`、`Idavidrein/gpqa`、`cais/hle`（Humanity's Last Exam）與 `gaia-benchmark/GAIA`。這呼應了現有大模型在傳統基準逐漸飽和後，社群急需具備專家級難度、防資料污染且涵蓋工具調用能力的新一代評測集。\n4. **具身智能（Embodied AI）與物理世界模擬（Physical AI）**：\n   如 `nvidia/simready-assets`、`nvidia/PhysicalAI-Autonomous-Vehicles`、`bones-studio/seed`（人形機器人動捕）與 `markov-ai/cad-1000-hours`。此類資料集的興起，顯示人工智慧正加速跨出純軟體領域，深入自動駕駛、機器人控制及工業設計等實體物理世界。\n5. **垂直領域微觀數據**：\n   如金融領域的高頻委託簿數據 `venvoo/china-a-share-l2-level2-limit-order-book-tick-data`，突顯了具備極高商業與策略價值的非公開/難以獲取的結構化時序數據對社群的強大吸引力。\n\n---\n\n### 2. 模態分佈\n\n在統計這批頂尖資料集的「模態」欄位後，可觀察到以下分佈特點：\n\n* **純文本（Text）及表格/文字複合（Tabular、Text）居於絕對優勢**：\n  在列出的 30 個資料集中，超過 70% 的項目包含文字或表格結構（例如 `fineweb` 系列、`the-stack`、`gpqa`、`arxiv-complete` 等）。這是由於當前生成式 AI 與大語言模型的生態最為成熟，訓練與評測文本資料的通用性與流通性最高。\n* **未標示模態（多為多感測器、3D、高頻時序或特殊二進位檔）佔比顯著**：\n  如 NVIDIA 的模擬資產、自動駕駛感測器數據、Level-2 訂單簿、骨骼動作捕捉等未特別標記常見模態的資料集，佔了近 20%。這反映出非傳統單一模態（如 3D CAD、LiDAR、MoCap、Parquet 訂單流）的高價值資料集正在快速累積聲量。\n* **多模態與視覺/音訊（Image, Video, Audio）穩定成長**：\n  包含經典視覺基準 `ILSVRC/imagenet-1k`、微調外掛 `gsdf/EasyNegative`、複合評測 `cais/hle`（Image/Text）、`gaia-benchmark/GAIA`（Audio/Image/Text）以及長達千小時的 `markov-ai/cad-1000-hours`（Video）。這顯示評測與訓練正從純文本轉向整合多感官與操作軌跡的多模態系統。\n\n---\n\n### 3. 趨勢總結\n\n最受社群青睞的數據集呈現出以下關鍵特質：\n\n* **極致的清洗與工程品質（High Quality & Transparency）**：如 FineWeb 系列與 The Stack，詳細記錄管線、過濾評分（Edu-score）與去重演算法，比單純龐大無序的網路爬蟲語料更具價值。\n* **長推論鏈與專家級門檻（Reasoning Depth & High Rigor）**：如 GPQA 與醫療 o1/R1 蒸餾數據，單純的問答已無法滿足需求，具備「思考過程（Chain-of-Thought）」與高度專業知識檢驗能力的資料集備受追捧。\n* **實體世界連動與可模擬性（Simulation-Ready）**：能夠直接導入仿真環境（如 Omniverse、Isaac Sim、ROS）的 3D 與機器人運動資料，因採集成本極高，一旦開源便能迅速累積超高人氣。\n* **高實用性與低取得門檻**：從最早期簡潔實用的 `prompts.chat` 到輕量且能驗證小模型能力的 `roneneldan/TinyStories`，易於上手且能立即應用的資料集長盛不衰。\n\n---\n\n### 4. 研究建議\n\n基於上述洞察，推薦研究者可投入以下具備高社群共鳴與影響潛力的方向：\n\n1. **特定複雜環境下的「操作軌跡與 Agent 推論」資料集**：\n   結合類似 GAIA 的評測概念與 `markov-ai/cad-1000-hours`、`gyung/LFM2-Terminal-SFT-Processed` 的工作流，建立具備多步工具調用、終端操作日誌（CLI/GUI 軌跡）與自我修正記錄的合成/專家混合語料庫，推動具體任務導向的通用 Agent 研究。\n2. **具身智能中的人機協作與物理動作捕捉（Embodied MoCap & Physics Traces）**：\n   延續 `bones-studio/seed` 與 NVIDIA SimReady 的熱度，針對特定真實作業場景（如精密裝配、家庭照護、雙手精細操作），構建經過標準化格式轉換（如 URDF、SOMA 標註）的多感測器對齊數據，填補物理世界模型在微觀動作上的空白。\n3. **具備可驗證推論過程的垂直專業蒸餾語料（Verifiable CoT in High-Stakes Domains）**：\n   借鑒 `medical-o1-reasoning-SFT` 的模式，在法律、金融審計、晶片設計或高階工程計算領域，構建每一步皆有外部工具驗證或嚴格符號檢驗的長推論軌跡資料集，避免幻覺並推動專家級小模型（SLM）的落地。\n\n---\n\n### 5. 總體陳述\n\n高按讚數資料集的核心吸引力在於其**「打破資源壁壘」與「引領研究範式轉移」**。無論是斥資龐大清理的兆級預訓練語料、昂貴的自動駕駛與人形機器人動捕數據，抑或是專家耗時撰寫的高難度評測基準，開源社群透過按讚給予具備極高採集成本、高度透明度與實用工程標準的資料集最高肯定；這也向研究社群揭示：資料工程不再只是模型的附屬品，資料集的品質深度與架構創新，才是引領下一代 AI 能力突破的核心關鍵。\n\n---\n\n### 6. 動能對照\n\n比對 7.0 天前的歷史快照，系統追蹤的 56 個資料集中有 50 個下載量上升、6 個下降，整體下載速率大幅提升 +24.1%。透過實際監測數據，可發現動態走勢與靜態按讚排行之間的顯著差異：\n\n* **升溫主題（工程落地、垂直市場與高頻時序數據）**：\n  * **金融與市場即時數據**展現出驚人的下載動能與關注爆發：例如 `pjpjq/blofin-oi-data`（下載量 +50.5%，+1,908,941）、新進榜的 `Falcon79epok/symbion-multi-ohlcv`，以及靜態榜中同時在動態榜飆升的 `venvoo/china-a-share-l2-level2-limit-order-book-tick-data`（下載量 +50.7%，+148,190，且單週按讚激增 +274）。\n  * **終端環境與實踐型 SFT**：`gyung/LFM2-Terminal-SFT-Processed` 下載量大幅成長 +82.8%（+1,226,217），顯示終端指令環境的微調資料需求急遽上升。\n  * **機器人具身模擬**：`nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim` 成長 +48.1%（+728,512），印證了具身智慧在工程端的實質下載調用。\n  * **全球事件與日常移動軌跡**：`openalphalab/gdelt-news` 成長率奪冠達 +154.7%（+307,995），`i998979/TransitApp` 成長 +48.4%（+1,195,354）。\n* **降溫主題（細分金融語音與部分專案）**：\n  * 包括 `Ato295/bnp-feed`、`Flotak/trading-data`、`Longfortpro/opra-gamma-snapshots`、`OperyaAI/FinancialVoiceArchive` 等金融特定分支資料集掉出榜外，反映金融市場細分微結構數據輪動極快。\n  * 特定硬體或早期專案如 `BrainCoTech/BrainCo-Teleop-RevoTron` 及 `ScaleAI/cooperation-bench` 亦降溫掉出榜外。\n* **與靜態排行的差異對照**：\n  * **「累積聲望」對比「即時運算消耗」**：靜態排行榜主要由歷史悠久的通用 LLM 預訓練集（FineWeb, Dolma）、對齊集（Alpaca, Dolly, HH-RLHF）與權威評測集（GSM8K, GPQA）佔據，其按讚數具備長期沈澱效益；\n  * 相對地，近期動態高成長項目（如 GDELT 新聞、Terminal SFT、加密貨幣/訂單簿資料）下載量動輒每週激增數十萬至百萬次，但按讚數普遍尚未跟上（多數按讚 +0）。這顯示社群當下的實際算力消耗與管線吞吐，正高度轉向專用自動化、即時分析與工程化落地管線，呈現出「實用走在聲量之前」的動態分歧。",
-  "last_modified_digest": "這是一份針對近期最新更新資料集與動能變化的**新興與活躍數據洞察報告**：\n\n---\n\n### 1. 主要領域分析\n\n從最新更新的資料集清單中，數據發布與維護的重心展現出明確的轉移與分化，主要集中在以下學術領域與應用主題：\n\n- **科學級多模態與視覺推理評估（Scientific Multimodal Benchmarks）**：過往多模態評估多偏向通用圖像描述（Image Captioning）或日常物件辨識，而近期出現了如 `commusim-hf/SIUA`（針對論文圖表的視覺邏輯錯誤偵測與修復）及 `SIQA/TrainSet`（科學影像品質評估）。這標誌著多模態 AI 的研究重心正從「看懂圖案」轉向「理解科學邏輯與圖表語義校驗」。\n- **高頻城市微觀動態與物聯網感知（Urban Micro-Mobility & Temporal Sensing）**：包含 `Malavnaik/dublin-bikes-weather-raw`（都柏林自行車與氣象高頻快照）與 `Jakov/bajs-zagreb-raw`（API 輪詢日誌）。研究人員不再只依賴靜態地理資訊，而是建構高時效、包含 HTTP 狀態與失敗回傳的真實世界時序資料管線。\n- **具身智能（Embodied AI）與策略內部特徵提取**：如 `podolinsky/pi05-libero-x-level123-features`，這類資料集不再只提供軌跡輸入輸出，而是記錄了機器人策略模型在閉環模擬中每一時間步的隱藏狀態（hidden states），顯示出機器人學界對「模型內部表示可解釋性」與「行為蒸餾」的強烈需求。\n- **不可篡改存證、情報與可驗證數據湖（Verifiable OSINT & Data Lakehouses）**：包含 `appendpage/ledger`（JCS 哈希鏈存證）、`SZLHOLDINGS/killinchu-osint-corpus`（開源海空情報）與 `voidash/ocr-lake`（喜馬拉雅與尼泊爾文獻 Lakehouse）。資料的防篡改性、真實來源可追溯性正成為訓練與微調架構的核心要求。\n- **特定語境語音與低資源文化資產**：如 `JacobLinCool/TEA-ASR-Synthetic-Speech` 針對台灣國語與中英夾雜（Code-switching）合成耳語（whisper）與正常語調，突顯了語音研究對於語用邊界條件（如氣音、混合語音）的精準補全。\n\n---\n\n### 2. 模態分佈\n\n- **文字與結構化表格（Text & Tabular）**：依然是主力模態（如 `openalphalab/gdelt-news`、`Syed110-3/karachi-aqi-predictor`、`abigailhaddad/dod-daily-contracts`），但在呈現上更偏向串流 Parquet 與具備結構化元數據的日誌記錄。\n- **視覺與動態影像（Image & Video）**：佔比顯著上升。除了傳統社群影片（`volvox99/reels`），更多的是科學圖表、顯微幾何（`alexeysakhalin/NeuroCorpus-Cellularis-1.47T-Atlas` 的 3D NIfTI 幾何圖與 .glb 模型）以及機器人閉環模擬視角。\n- **音訊與合成語音（Audio & Synthetic Speech）**：出現高控制度的合成多模態配對（如標註耳語/正常說話切換的台式中英文語音）。\n- **未標示（Unspecified）與複合封裝資料**：在列表中高達約 17 個。這並非缺少資訊，而是代表資料結構演進為包含嵌入式資源的複合型產物，例如 `dauvannam321/fineweb-vi-single-file-html`（將 CSS、字型與圖像打包為單一 HTML）或多維度串流 Parquet 湖，傳統單一模態標籤已難以精準涵蓋。\n\n---\n\n### 3. 趨勢總結\n\n當前展現高度活躍性的數據反映出兩大技術進展與社會需求：\n\n1. **從「靜態爬取」走向「具可溯源性的高頻連續串流」**：如 GDELT 實時重構、自行車 API 每小時快照與哈希鏈帳本。AI 社群不再滿足於一次性爬蟲資料集，而是在乎數據在時間軸上的連續性、合法性驗證以及對漂移（Drift）的抗性。\n2. **多模態評測由「外觀感知」深化至「邏輯糾錯與深層模擬」**：由 `SIUA` 與機器人政策特徵資料集可見，多模態領域正跳脫淺層的視覺問答（VQA），邁向驗證科學因果、偵測圖表矛盾，以及解析具身神經網路內部動態的深水區。\n\n---\n\n### 4. 研究建議\n\n基於最新數據趨勢，推薦以下前瞻性研究方向：\n\n1. **科學論文圖表的自動化事實查核與視覺-邏輯修復（Visual-Logical Auto-Repair）**：\n   - *方案*：利用 `commusim-hf/SIUA` 與 `SIQA/TrainSet`，訓練或微調視覺語言模型（VLM），使其專注於論文圖表中的數據矛盾、坐標軸錯誤或異常趨勢檢測，打造學術同行評審（Peer Review）的輔助推理代理人（Reviewer Agent）。\n2. **基於神經內部特徵的具身策略蒸餾與診斷（Embodied Policy Introspection）**：\n   - *方案*：結合 `podolinsky/pi05-libero-x-level123-features` 所記錄的閉環策略隱藏狀態，研究如何透過探針（Probing）技術解析端到端機器人模型在各任務階段的空間表徵與失敗預警機制，降低實體機器人部署的黑箱風險。\n3. **混合語境下高抗噪語音辨識與聲學適應（Code-Switching & Acoustic Adaptation）**：\n   - *方案*：運用 `JacobLinCool/TEA-ASR-Synthetic-Speech` 的正常/耳語雙重對照，探索微型 ASR 模型在語碼轉換（台式國語/英語）及極端聲學條件（氣音、低信噪比）下的泛化能力。\n\n---\n\n### 5. 總體陳述\n\n資料集是 AI 演算法演進的先期指標。關注「近期頻繁更新」與「高動態維護」的資料集，能讓研究人員跳脫已被過度擬合的經典基準（Benchmarks），第一時間掌握業界與前沿學界正在收集的新場景、新邊界案例與結構化範式，從而在下一波模型架構轉向或應用爆發前搶佔先機。\n\n---\n\n### 6. 動能對照\n\n比對系統 7.0 天前的快照數據（整體下載量增長 +24.1%，追蹤 56 個資料集中 50 個上升、6 個下降）：\n\n- **顯著升溫的領域**：\n  1. **實時全球情報與新聞聚合**：`openalphalab/gdelt-news` 呈現爆發性成長，下載速率飆升 **+154.7%**（增加 307,995 次下載），顯示社群對持續更新的巨量多語言新聞語料需求極大。\n  2. **智慧終端與代碼微調**：`gyung/LFM2-Terminal-SFT-Processed` 下載速率激增 **+82.8%**（+1,226,217），凸顯終端操作指令與程式碼 SFT 數據處於極高熱度。\n  3. **高頻金融量化與 Order Book 數據**：`venvoo/china-a-share-l2-level2-limit-order-book-tick-data` 增長 **+50.7%**（+148,190，且獲得 +274 按讚，社群認可度極高），以及 `pjpjq/blofin-oi-data`（+50.5%，+1,908,941），反映出微觀金融時序數據正在大規模被載入訓練。\n  4. **實體模擬與大型具身智能**：`nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim` 增長 **+48.1%**（+728,512），與靜態列表中出現的機器人特徵數據互相印證，實體 AI（Physical AI）正迎來巨大的算力與數據吞吐。\n- **降溫或輪替的領域**：\n  - 過去一週有 32 個資料集掉出活躍榜，包含舊有的交易數據（如 `Flotak/trading-data`、`Ato295/bnp-feed`、`Longfortpro/opra-gamma-snapshots`）以及先前的評測或遙操作數據（如 `BrainCoTech/BrainCo-Teleop-RevoTron`、`ScaleAI/cooperation-bench`）。\n- **與靜態列表呈現的差異**：\n  - 最新修改的「靜態列表」充斥著許多**剛上架或處於測試階段的小眾資料集**（下載數 0 ~ 數百次，如多個個人備份或特定區域的單檔 HTML）；然而「動能數據」則清楚指明，**真正吸引大規模算力與研發關注的主流方向**是**物理具身智能（Physical AI）**、**代碼終端 SFT** 以及**超高頻金融/全球事件流**。研究人員應結合這兩者：以高動能項目掌握主流技術動向，同時以靜態新進榜項目發掘潛在的長尾利基點。",
+  "downloads_digest": "這是一份針對當前 Hugging Face 高下載量資料集的深度分析與策展洞察報告：\n\n---\n\n### 1. 主要領域分析\n\n從當前下載量榜單中，可以觀察到熱門資料集高度集中於以下五個核心領域：\n\n1. **具身智能、自動駕駛與物理模擬（Embodied AI & Robotics）**：\n   - 代表項目：`agibot-world/AgiBotWorld2026`（真實世界具身智能）、`nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim`（機器人跨本體操控軌跡）、`nvidia/simready-assets`（物理模擬資產）、`tasl-lab/uniocc`（自動駕駛 3D 佔用預測）。\n   - 現況：研究已從傳統 2D 電腦視覺轉向注重真實空間感知、機器人軌跡互動與 3D 物理場景重建。\n\n2. **金融科技與高頻量化交易（FinTech & Quantitative Finance）**：\n   - 代表項目：`pjpjq/blofin-oi-data`（未平倉合約）、`linxy/USDT-M_Perpetual_Futures`（加密永續合約 OHLCV 及資金費率）、`Falcon79epok/symbion-multi-ohlcv`。\n   - 現況：高頻時序市場數據被大量演算法交易者與研究機構直接透過 API 串流下載，成為下載量的主力之一。\n\n3. **大型語言模型（LLM）預訓練與高階微調（LLM Pre-training & SFT）**：\n   - 代表項目：`m-a-p/FineFineWeb`（細粒度領域網頁語料）、`ksolovev/fine-news`（多語言新聞過濾語料）、`gyung/LFM2-Terminal-SFT-Processed`（終端命令微調）。\n   - 現況：業界對語料的需求從「通用大規模爬取」轉向「細粒度高質量過濾」與「專業場景（如終端機互動）微調」。\n\n4. **基準評測與推理驗證（Benchmarks & Reasoning）**：\n   - 代表項目：`Salesforce/wikitext`（經典語言模型基準）、`openai/gsm8k`（小學數學多步驟推理基準）。\n   - 現況：模型迭代中不可或缺的基準集，因持續整合至各大評測管線（LLM Evaluation Pipelines），長期維持龐大下載量。\n\n5. **系統工程、MLOps 與自動化管線（System Automation & MLOps）**：\n   - 代表項目：`hf-doc-build/doc-build-dev`、`huggingface/documentation-images`、`gradio/frontend` 以及一系列由腳本自動維護的代碼資料（如 `wegrthj/*`）。\n   - 現況：許多團隊直接將 Hugging Face 當作 CI/CD 與自動化儲存媒介，產生極高頻次的機器自動調用。\n\n---\n\n### 2. 模態分佈\n\n在榜單標註的模態中，分佈特性如下：\n\n- **未標示（Unlabeled / Custom）**：佔比最大（超過 50%）。涵蓋了金融快照、機器自動化中繼檔、機器人動作描述檔等客製化格式（JSON/Parquet/CSV）。\n- **文本（Text）與表格（Tabular）**：佔比約 25%–30%。兩者常合併出現（如 `FineFineWeb`、`symbion-multi-ohlcv`），是 NLP 預訓練與結構化數值預測的基石。\n- **圖像（Image）與 3D**：如 `Benjy/typed_digital_signatures`、`tasl-lab/uniocc`、`xlangai/osworld_v2_assets`，在數位 Agent、自駕與 OCR/簽名分析中佔有一席之地。\n- **多維時序（Time-Series）與影片（Video）**：如 `Salesforce/GiftEvalPretrain`、`nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim`，屬於資料密集型模態，專用於具身控制與時間序列基礎模型。\n\n**模態亮點**：\n雖然純文字與表格依然是主流，但**3D 與動態操控軌跡（Video / Multi-view Trajectories）的下載量突破數百萬**，顯示多模態研究已全面向物理世界擴展。\n\n---\n\n### 3. 趨勢總結\n\n1. **實體世界 AI（Physical AI）爆發**：以 NVIDIA GR00T 與 AgiBot 2026 為首，具身智能正在經歷「ImageNet 時刻」，跨實體操控、模擬到真實（Sim-to-Real）的數據需求急劇上升。\n2. **語料品質極致細化**：單純的 Common Crawl 已無法滿足需求，以 `FineFineWeb`、`fine-news` 為代表的領域特化、語義分級高品質語料成為主力。\n3. **高頻金融量化成為重要分支**：加密貨幣與衍生品市場的 OHLCV、持倉量（Open Interest）數據下載增速顯著，AI 與量化策略的結合熱度不減。\n4. **經典評測長期常青**：`wikitext` 與 `gsm8k` 依然維持在數百萬級別，證明其在評估模型基礎能力時的不可替代性。\n\n---\n\n### 4. 研究建議\n\n1. **方向一：具身智能跨實體策略泛化（Cross-Embodiment Policy Learning）**\n   - **建議專案**：結合 `nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim` 與 `agibot-world/AgiBotWorld2026`，研究如何讓單一策略模型（如 VLA - Vision-Language-Action）適應多種不同機械手臂與夾爪結構，探索機器人操作的泛化極限。\n2. **方向二：終端與操作系統層級的自主智能體（OS/Terminal Autonomous Agents）**\n   - **建議專案**：基於 `gyung/LFM2-Terminal-SFT-Processed` 與 `xlangai/osworld_v2_assets`，構建針對命令列（CLI）與圖形介面（GUI）的系統自動化 Agent，著重研究多步驟工具調用與錯誤自我修正機制。\n3. **方向三：跨領域多變量時間序列基礎模型（Time-Series Foundation Models）**\n   - **建議專案**：利用 `Salesforce/GiftEvalPretrain` 的 450 萬條時序數據，搭配高頻金融衍生品數據（`linxy/USDT-M_Perpetual_Futures`），訓練零樣本（Zero-shot）時序預測模型，驗證基礎模型在跨頻率市場資料下的泛化與抗過擬合能力。\n\n---\n\n### 5. 總體陳述\n\n當前高下載量數據類型正夯的本質，在於 AI 領域正從「單純的數位世界認知（文本/對話）」邁向「具備實體互動能力的行動體（具身控制、環境模擬、終端操作）」，以及能直接創造高附加價值的「專業垂直決策（量化交易、領域專家模型）」。這些數據為社群提供了從虛擬推論跨入實體操控與高價值落地的燃料，標誌著通用人工智慧（AGI）正加速向實體物理世界與專業工業管線滲透。\n\n---\n\n### 6. 動能對照\n\n根據系統追蹤 55 個資料集的快照對比（整體下載量變化 **+26.5%**，48 升 7 降）：\n\n- **升溫主題**：\n  1. **金融高頻微結構數據加速暴增**：\n     - `pjpjq/blofin-oi-data` 下載量暴漲 **+62.6%（+2,380,790）**。\n     - `venvoo/china-a-share-l2-level2-limit-order-book-tick-data` 成長 **+52.8%（+158,348）**，按讚數增加 **+302**。\n     - 新進榜名單中也出現了 `Falcon79epok/symbion-multi-ohlcv`。\n  2. **專用終端微調數據急速抬頭**：\n     - `gyung/LFM2-Terminal-SFT-Processed` 出現 **+63.1%（+1,065,370）** 的顯著增長，顯示終端 Agent SFT 需求短期內激增。\n  3. **自動化批次資料流動**：\n     - `wegrthj/e94fjt-v654-raw`（**+71.1%, +1,135,191**）、`wegrthj/kbcpjv-qi9l-raw`（**+64.3%, +1,178,331**）與 `i998979/TransitApp`（**+59.0%, +1,472,940**）短期下載速率劇烈爬升。\n\n- **降溫主題**：\n  - 掉出榜外的 33 個項目中，包括視覺-語言模型剪枝評測（`haick26-vlm-token-pruning`）、全景世界模型（`JiaJinrang/PanoWorld`）以及社群虛擬經濟分析（`virtual-game-economies-20d`），顯示特定小眾競賽型或階段性驗證專案的熱度有所冷卻。\n\n- **與靜態排行的差異**：\n  - **靜態排行**呈現的是累積基礎深厚的領域龍頭（如 WikiText、GSM8K 等經典 Benchmark，以及 NVIDIA SimReady 這一類穩定大庫）；\n  - **動能分析**則揭示了市場在當下的「急迫需求」，特別是**量化金融數據與終端執行指令集**在近 7 天內以 50%–70% 的極高增速爆發，反映出即時交易策略回測與行動端 Agent 的開發正在經歷新一輪的高強度驗證週期。",
+  "likes_digest": "這是一份針對當前 Hugging Face 高按讚數資料集的深度策展與社群洞察報告：\n\n---\n\n### 1. 主要領域分析\n從按讚數名列前茅的 30 個資料集中，社群關注點高度集中於以下核心領域，鮮明反映了當前生成式 AI 與大型模型的研究焦點：\n\n*   **大語言模型（LLM）基底預訓練與清洗**：以 `HuggingFaceFW/fineweb`（4,020 讚）、`fineweb-edu`、`fineweb-2` 以及 `togethercomputer/RedPajama-Data-1T`、`allenai/dolma` 為代表。社群對於「規模化且經過精細過濾」的開放語料需求極大。\n*   **對齊（Alignment）與指令微調（SFT/RLHF）**：包含 `Anthropic/hh-rlhf`（2,252 讚）、`OpenAssistant/oasst1`、`databricks/databricks-dolly-15k` 與經典的 `tatsu-lab/alpaca`。此外，`lmsys/lmsys-chat-1m` 反映出真實人機互動對話軌跡的極高價值。\n*   **複雜推理、程式設計與代理人（Agent / Reasoning）**：包含針對極限難度的基準與微調集，如 `openai/gsm8k`、`cais/hle`（Humanity's Last Exam）、`Idavidrein/gpqa`、`FreedomIntelligence/medical-o1-reasoning-SFT` 及 `MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x`。這顯示社群正全力由「常規知識問答」轉向「深度思維鏈（CoT）與專業領域驗證」。\n*   **實體 AI（Physical AI）、機器人與世界模擬**：如 `nvidia/simready-assets`（2,771 讚）、`nvidia/PhysicalAI-Autonomous-Vehicles`、`bones-studio/seed`（人形機器人動作捕捉）與 `markov-ai/cad-1000-hours`（GUI/CAD 操作錄影）。這體現 AI 從純文字空間走向具身智慧與物理操作的重大轉向。\n*   **垂直專業領域與實用工具**：如量化金融交易 `venvoo/china-a-share-l2-level2-limit-order-book-tick-data`、學術文獻全庫 `secemp9/arxiv-complete` 及熱門 Prompt 庫 `fka/prompts.chat`（10,077 讚，社群應用工具）。\n\n---\n\n### 2. 模態分佈\n在選取的 30 個資料集中，各模態的分佈統計如下：\n\n*   **純文字（Text）**：11 個（約 36.7%）\n*   **表格與文字（Tabular、Text）**：7 個（約 23.3%）\n*   **未標示（通常為 3D 資產、感測器多模態或大型資料流）**：6 個（20%）\n*   **影像（Image）**：2 個（約 6.7%）\n*   **影像與文字（Image、Text）**：2 個（約 6.7%）\n*   **多模態綜合（Audio、Image、Text）**：1 個（約 3.3%）\n*   **影片（Video）**：1 個（約 3.3%）\n\n**觀察**：**文字（純文字與表格文字合計佔 60%）依然是社群最容易給予按讚的主流模態**。主要原因是文字資料集在 LLM 預訓練、指令微調與推理評測上的通用性極高、使用門檻相對較低。然而，以 3D/感測器為核心的未標示資產（如 NVIDIA 物理 AI 與具身資產）與視覺-語言多模態資料集，按讚數與下載動能正呈現顯著成長。\n\n---\n\n### 3. 趨勢總結\n最受社群青睞的資料集類型具備以下三大特質：\n\n1.  **「極限高品質」勝過單純海量**：以 `fineweb-edu`（利用教育評分篩選）與 `TinyStories` 為例，社群高度推崇透過嚴格合成或過濾機制打造的「高密度資訊數據」，能大幅降低訓練成本並提升模型收斂效率。\n2.  **思維鏈（CoT）與專業深度**：如 o1 系列的長推理軌跡（`medical-o1`、`Fable-5.1`）與專家級基準（`GPQA`、`HLE`）。社群偏好「難以被輕易攻破」且「展示多步驟複雜推理」的結構化數據。\n3.  **高度實用性與開箱即用**：包括完整的提示詞庫（`prompts.chat`）或具備完整模擬格式的具身資料（`bones-studio/seed`），具備明確的應用場景與立即可重現性。\n\n---\n\n### 4. 潛在研究建議\n根據高人氣資料集的特性，推薦以下 3 個具有高社群共鳴與研究潛力的方向：\n\n1.  **長思維鏈（Long CoT）與 Agent 執行軌跡合成**：\n    *   *建議*：借鑑 `Fable-5.1` 與 `medical-o1`，針對軟體工程、複雜定理證明或金融分析，構建包含「嘗試、報錯、自我糾錯、驗證」的多輪長思維鏈數據集，並透過強驗證器進行嚴格過濾。\n2.  **實體 AI 與具身機器人操作（Physical AI & Embodiment）**：\n    *   *建議*：參考 `nvidia/simready-assets` 與 `bones-studio/seed`，策展針對人形機器人運動、靈巧手操作或多感測器融合的標準化動作軌跡資料集，並提供與常見模擬器（如 Isaac Sim）直接對接的格式。\n3.  **領域專用高難度評測基準（Frontier Evaluation Benchmarks）**：\n    *   *建議*：借鑑 `cais/hle` 與 `gaia-benchmark/GAIA`，開發需要多模態輸入、多步驟工具調用（Tool-use）且具備防爬取污染機制的領域評測集，為下一代推理模型提供客觀天花板。\n\n---\n\n### 5. 總體陳述\n高按讚數資料集之所以備受追捧，本質在於它們**定義了 AI 能力躍遷的「燃料標準」與「度量衡」**。從早期奠定社群開源基礎的指令集，到現今推動前沿推理的教育級語料與具身智慧資產，社群用按讚投票支持「高資料純度」、「高重現價值」與「能解決真實邊界難題」的策展成果。這對研究者的啟示是：未來的競爭不再是資料抓取量的比拼，而是資料管線設計（過濾、合成、驗證）與專業領域洞察力的競爭。\n\n---\n\n### 6. 動能對照（靜態排行 vs. 近期動能）\n對照近 7 天的實際監測數據，整體追蹤的 55 個資料集中有 48 個下載量上升、7 個下降，總下載速率提升了 +26.5%，呈現出與靜態按讚排行不同的動態特徵：\n\n*   **正在升溫的主題與模態**：\n    *   **高頻金融與市場數據**：靜態榜單中的 `venvoo/china-a-share-l2-level2-limit-order-book-tick-data` 展現強勁爆發力，下載量激增 +52.8%（+158,348），按讚亦顯著增加 +302；同時動能榜首包含 `pjpjq/blofin-oi-data`（下載量 +62.6%，增量達 +2,380,790）及新進榜的 `Falcon79epok/symbion-multi-ohlcv`，顯示金融訂單簿與高頻交易數據在實際生產應用中需求急遽上升。\n    *   **終端/系統級 Agent 與工程數據**：`gyung/LFM2-Terminal-SFT-Processed` 下載量成長 +63.1%（+1,065,370），反映基於終端操作環境（Terminal）的 SFT 數據在短期內受到密集調用。\n    *   **自動化資料處理管線產出**：如 `wegrthj` 系列的多個 raw/data 集合下載量普遍飆升 45%～71%（單項增量皆破百萬）。\n*   **正在降溫的主題**：\n    *   掉出榜外的 33 個資料集中，涵蓋了特定的視覺語言模型剪枝（`Aisarab/haick26-vlm-token-pruning`）、全景世界生成（`JiaJinrang/PanoWorld`）以及特定單一的 VLA 具身資料集（`Pragya-AI/PragyaVLA-Dataset`），顯示單一特定架構的小型實驗性多模態研究，短期下載熱度退潮較快。\n*   **靜態按讚與近期動能的差異**：\n    *   **按讚數（累積聲譽）**：傾向集中於具指標性意義的經典資產（如 `ImageNet`、`hh-rlhf`、`alpaca`、`prompts.chat`），具有強大的社群象徵與引用價值，但部分歷史資料集單週按讚已無變動或下載速率相對平緩。\n    *   **下載動能（實際工作負載）**：增長最快的 10 個項目中，有 9 個單週按讚維持 +0，但下載速率呈現 40%～70% 以上的高速成長，反映大量自動化訓練管線、高頻量化系統及專案部署正進行實質的批次抓取。當前「高產能運作中」的實際需求正快速流向實用金融數據、終端系統交互與大規模處理管線的中繼資料。",
+  "last_modified_digest": "以下是根據最新更新的資料集列表及系統動能分析所產生的「新興與活躍數據洞察報告」：\n\n---\n\n### 1. 主要領域分析\n從最近頻繁更新與新發布的資料集中，可以歸納出以下幾個核心領域與研究焦點：\n\n*   **社群即時輿情與多語言長尾文檔**：如 `aisbergpublicorganization/telegram-news-ua-dataset` 持續收集烏克蘭 Telegram 新聞與討論串；`voidash/ocr-lake` 則專注於尼泊爾與喜馬拉雅地區文字的 OCR 與文件理解。這顯示數據收集正向「高度即時性社群語料」以及「低資源/特定地理區域語言文檔」深化。\n*   **AI 代理與社群評測基準（Agent & Arena Benchmarks）**：如 `agents-course/unit4-students-scores`、`Network72/poga-pro-2026-ai-benchmarks` 以及記錄語音模型評測的 `Pendrokar/TTS_Arena`。這反映 AI 社群對於評測的關注度正從靜態通用基準轉移至即時對戰（Arena）、商業自動化代理實戰成效及教育追蹤。\n*   **氣象、科學與物理符號數據**：如大氣數值預報資料 `PhillyWeatherGuy/baroclinic-hrrr-data`、科學文檔歸檔 `anzahorodnii/sci-archive1`，以及探索物理因果與本體論的 `ApplePiesFromScratch/promote-to-primitive-physics-examples`，顯示 AI for Science（AI4S）持續在特定垂直學科擴充深層數據。\n*   **即時遙測、系統日誌與交易/流數據**：包含 `SZLHOLDINGS/wink-observatory-data`（即時 3D 遙測日誌）、`kickdatabase/kicklog` 與 `Ato295/bnp-feed` 等。\n\n---\n\n### 2. 模態分佈\n在本次列表的 30 個資料集中：\n*   **未標示（Unlabeled）佔多數**：約有 21 個資料集未明確標記模態，但細看其描述涵蓋了圖像字節（如 WebP 格式的 OCR 資料）、科學數值陣列（Parquet）、模型日誌及 LoRA 權重目錄。\n*   **文字（Text）與表格（Tabular）**：已標示的資料集主要由 Text（6 個）與 Tabular（3 個）主導，例如流式社群對話、評測分數庫（SQLite/結構化表）、預測需求數據等。\n*   **多模態（Image、Video）**：如 `kevrsztorm/fitmitkev-bilder`（圖像與影片）與 `Droomon/e7-preview`（圖像與文字）。\n\n這表明當前數據擴充仍以具備高度結構化或純文字特性的資訊為主，但底層透過 Parquet 等高效能格式儲存多模態字節（如 OCR Lake）的「混合型數據湖（Data Lakehouse）」架構正在快速普及。\n\n---\n\n### 3. 趨勢總結\n目前展現高度時效性與活躍度的數據具有兩大特徵：\n1.  **「活數據（Live/Continuous Streams）」取代靜態抓取**：如 Telegram 持續追蹤新聞串、WINK Observatory 的即時遙測、HRRR 氣象即時預報。這反映了模型開發需求從「預訓練靜態資料」轉向「在線適應、連續學習與即時推論驗證」。\n2.  **安全與盲測機制驅動的競技場數據**：例如 TTS Arena 明確記錄模型故障但基於安全考量分離音訊樣本。社群評估機制日趨成熟，越來越依賴真實使用者互動或自動化代理的實際交互回饋。\n\n---\n\n### 4. 前瞻性研究建議\n1.  **低資源與複合版面文檔的現代化視覺語言模型（VLM）微調**：\n    利用如喜馬拉雅地區的多語言 OCR 數據湖（`voidash/ocr-lake`）與圖像文本對，探索在複雜排版、古老/罕見語系下的小型視覺語言模型高效遷移技術。\n2.  **基於盲測日誌（Arena Logs）的語音與多模態模型「故障診斷與偏好對齊」**：\n    利用 `Pendrokar/TTS_Arena` 等評測資料庫，跳過昂貴的端到端資料收集，直接研究「使用者評分差異」與「模型輸出失效模式（Failure Modes）」，進行更精準的 Direct Preference Optimization (DPO)。\n3.  **大氣/物理先驗融入的時序預測代理**：\n    結合高解析度氣象數據（`baroclinic-hrrr-data`）與因果物理聲明卡（`promote-to-primitive-physics-examples`），設計具備物理約束（Physics-Informed）的環境預測或能源調度 AI 代理。\n\n---\n\n### 5. 總體陳述\n關注近期活躍的數據集能幫助研究者在「預訓練模型發布潮」之後，精準捕捉到當前工業界與學術界**真正面臨的瓶頸**——例如即時性、邊緣語言落地、評測安全與物理約束。搶先採用這些最新沉澱的數據，是避免研究同質化並維持前瞻競爭力的關鍵。\n\n---\n\n### 6. 動能對照分析\n比對系統在 7.0 天前的快照數據（整體下載量變化 +26.5%）：\n\n*   **正在升溫的主題與模態**：\n    *   **高頻金融與市場訂單簿數據**呈現極強的爆發力：`pjpjq/blofin-oi-data` 下載量成長 **+62.6%（+2,380,790）**；`venvoo/china-a-share-l2-level2-limit-order-book-tick-data` 下載量成長 **+52.8%（+158,348）** 且獲得多達 **+302** 個按讚。\n    *   **終端機互動與 SFT 訓練資料**：`gyung/LFM2-Terminal-SFT-Processed` 下載量大幅成長 **+63.1%（+1,065,370）**，顯示針對 Terminal/Agent 執行的指令微調數據需求極為強勁。\n    *   **大規模原始數據集**：如 `wegrthj` 系列原始資料集（`e94fjt-v654-raw` **+71.1%**、`kbcpjv-qi9l-raw` **+64.3%** 等）下載量均呈現超過百萬級別的激增。\n*   **正在降溫的主題**：\n    *   在掉出榜外的 33 個資料集中，包括了 VLM 剪枝研究（`Aisarab/haick26-vlm-token-pruning`）、全景世界生成（`JiaJinrang/PanoWorld`）以及社群與網路審查時序數據（`KeremTT/ai-tech-virality-20d` 等），顯示特定週期性的研究熱度或短期抓取專案正逐步退潮。\n*   **與靜態排行的差異**：\n    靜態排行（最新修改）僅反映「發布者當下正在上傳/維護」的資料集（例如各類包含日誌、小眾語言與教學分數的專案）；然而**動能指標**揭示了真實社群與算力正在大規模消耗的領域——**金融 Level-2 Tick/合約未平倉數據**與**AI 終端代理（Terminal SFT）資料**才是實際上獲得巨量下載吞吐與社群認可的深層主力。",
   "digests_generated_at": {
-    "downloads": "2026-12-25T21:01:43.835464+00:00",
-    "likes": "2026-12-25T21:01:43.835464+00:00",
-    "last_modified": "2026-12-25T21:01:43.835464+00:00"
+    "downloads": "2026-12-26T19:50:56.394579+00:00",
+    "likes": "2026-12-26T19:50:56.394579+00:00",
+    "last_modified": "2026-12-26T19:50:56.394579+00:00"
   },
   "trending": {
     "available": true,
     "window_days": 7.0,
-    "baseline_date": "2026-12-18T20:15:48.388314+00:00",
-    "current_date": "2026-12-25T21:01:43.823695+00:00",
+    "baseline_date": "2026-12-19T19:28:00.193038+00:00",
+    "current_date": "2026-12-26T19:50:56.381288+00:00",
     "min_downloads": 1000,
     "items": [
       {
-        "id": "openalphalab/gdelt-news",
-        "downloads": 507089,
-        "likes": 3,
-        "downloads_delta": 307995,
-        "downloads_pct": 154.7,
-        "likes_delta": 0,
-        "likes_pct": 0.0
-      },
-      {
-        "id": "gyung/LFM2-Terminal-SFT-Processed",
-        "downloads": 2707986,
-        "likes": 5,
-        "downloads_delta": 1226217,
-        "downloads_pct": 82.8,
-        "likes_delta": 0,
-        "likes_pct": 0.0
-      },
-      {
         "id": "wegrthj/e94fjt-v654-raw",
-        "downloads": 2502744,
+        "downloads": 2731495,
         "likes": 1,
-        "downloads_delta": 924860,
-        "downloads_pct": 58.6,
+        "downloads_delta": 1135191,
+        "downloads_pct": 71.1,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
         "id": "wegrthj/kbcpjv-qi9l-raw",
-        "downloads": 2773258,
+        "downloads": 3011569,
         "likes": 0,
-        "downloads_delta": 953107,
-        "downloads_pct": 52.4,
+        "downloads_delta": 1178331,
+        "downloads_pct": 64.3,
         "likes_delta": 0,
         "likes_pct": null
       },
       {
-        "id": "venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
-        "downloads": 440327,
-        "likes": 1500,
-        "downloads_delta": 148190,
-        "downloads_pct": 50.7,
-        "likes_delta": 274,
-        "likes_pct": 22.3
+        "id": "gyung/LFM2-Terminal-SFT-Processed",
+        "downloads": 2753086,
+        "likes": 5,
+        "downloads_delta": 1065370,
+        "downloads_pct": 63.1,
+        "likes_delta": 0,
+        "likes_pct": 0.0
       },
       {
         "id": "pjpjq/blofin-oi-data",
-        "downloads": 5685947,
+        "downloads": 6185256,
         "likes": 2,
-        "downloads_delta": 1908941,
-        "downloads_pct": 50.5,
+        "downloads_delta": 2380790,
+        "downloads_pct": 62.6,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
         "id": "i998979/TransitApp",
-        "downloads": 3665490,
+        "downloads": 3970537,
         "likes": 5,
-        "downloads_delta": 1195354,
-        "downloads_pct": 48.4,
-        "likes_delta": 0,
-        "likes_pct": 0.0
-      },
-      {
-        "id": "nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
-        "downloads": 2242331,
-        "likes": 261,
-        "downloads_delta": 728512,
-        "downloads_pct": 48.1,
+        "downloads_delta": 1472940,
+        "downloads_pct": 59.0,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
         "id": "wegrthj/kbcpjv-v654-data",
-        "downloads": 2712884,
+        "downloads": 2924369,
         "likes": 6,
-        "downloads_delta": 842629,
-        "downloads_pct": 45.1,
+        "downloads_delta": 1057720,
+        "downloads_pct": 56.7,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
+        "id": "venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
+        "downloads": 458042,
+        "likes": 1537,
+        "downloads_delta": 158348,
+        "downloads_pct": 52.8,
+        "likes_delta": 302,
+        "likes_pct": 24.5
+      },
+      {
         "id": "KakologArchives/KakologArchives",
-        "downloads": 2750841,
+        "downloads": 2943723,
         "likes": 37,
-        "downloads_delta": 770103,
-        "downloads_pct": 38.9,
+        "downloads_delta": 943587,
+        "downloads_pct": 47.2,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
         "id": "wegrthj/kbcpjv-qi9l-data",
-        "downloads": 3107556,
+        "downloads": 3310275,
         "likes": 3,
-        "downloads_delta": 864621,
-        "downloads_pct": 38.5,
+        "downloads_delta": 1051636,
+        "downloads_pct": 46.6,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
         "id": "wegrthj/l36l5h-v654-raw",
-        "downloads": 3339771,
+        "downloads": 3552102,
         "likes": 3,
-        "downloads_delta": 919506,
-        "downloads_pct": 38.0,
+        "downloads_delta": 1112817,
+        "downloads_pct": 45.6,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
         "id": "tasl-lab/uniocc",
-        "downloads": 2167522,
+        "downloads": 2337081,
         "likes": 13,
-        "downloads_delta": 550372,
-        "downloads_pct": 34.0,
+        "downloads_delta": 720701,
+        "downloads_pct": 44.6,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
         "id": "wegrthj/e94fjt-qi9l-data",
-        "downloads": 3651894,
+        "downloads": 3871831,
         "likes": 3,
-        "downloads_delta": 911889,
-        "downloads_pct": 33.3,
+        "downloads_delta": 1131902,
+        "downloads_pct": 41.3,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
-        "id": "databricks/databricks-dolly-15k",
-        "downloads": 149230,
-        "likes": 1060,
-        "downloads_delta": 37103,
-        "downloads_pct": 33.1,
-        "likes_delta": 2,
-        "likes_pct": 0.2
-      },
-      {
-        "id": "linxy/USDT-M_Perpetual_Futures",
-        "downloads": 4421903,
-        "likes": 9,
-        "downloads_delta": 1072618,
-        "downloads_pct": 32.0,
-        "likes_delta": 1,
-        "likes_pct": 12.5
-      },
-      {
-        "id": "wikimedia/wikipedia",
-        "downloads": 791648,
-        "likes": 2051,
-        "downloads_delta": 188259,
-        "downloads_pct": 31.2,
-        "likes_delta": 164,
-        "likes_pct": 8.7
-      },
-      {
-        "id": "HuggingFaceFW/fineweb-2",
-        "downloads": 478123,
-        "likes": 1260,
-        "downloads_delta": 110383,
-        "downloads_pct": 30.0,
-        "likes_delta": 202,
-        "likes_pct": 19.1
-      },
-      {
         "id": "wegrthj/l36l5h-qi9l-data",
-        "downloads": 3600369,
+        "downloads": 3812578,
         "likes": 5,
-        "downloads_delta": 771913,
-        "downloads_pct": 27.3,
+        "downloads_delta": 983956,
+        "downloads_pct": 34.8,
         "likes_delta": 2,
         "likes_pct": 66.7
       },
       {
+        "id": "wikimedia/wikipedia",
+        "downloads": 827515,
+        "likes": 2055,
+        "downloads_delta": 209552,
+        "downloads_pct": 33.9,
+        "likes_delta": 141,
+        "likes_pct": 7.4
+      },
+      {
+        "id": "gwcfc/gwcfc-models",
+        "downloads": 111758,
+        "likes": 1,
+        "downloads_delta": 27273,
+        "downloads_pct": 32.3,
+        "likes_delta": -1,
+        "likes_pct": -50.0
+      },
+      {
+        "id": "databricks/databricks-dolly-15k",
+        "downloads": 150000,
+        "likes": 1060,
+        "downloads_delta": 36414,
+        "downloads_pct": 32.1,
+        "likes_delta": 1,
+        "likes_pct": 0.1
+      },
+      {
         "id": "hf-doc-build/doc-build",
-        "downloads": 2368750,
+        "downloads": 2490278,
         "likes": 32,
-        "downloads_delta": 482539,
-        "downloads_pct": 25.6,
+        "downloads_delta": 585420,
+        "downloads_pct": 30.7,
         "likes_delta": 1,
         "likes_pct": 3.2
       },
       {
         "id": "gradio/frontend",
-        "downloads": 1913960,
+        "downloads": 2003081,
         "likes": 6,
-        "downloads_delta": 387636,
+        "downloads_delta": 449835,
+        "downloads_pct": 29.0,
+        "likes_delta": 0,
+        "likes_pct": 0.0
+      },
+      {
+        "id": "linxy/USDT-M_Perpetual_Futures",
+        "downloads": 4441772,
+        "likes": 10,
+        "downloads_delta": 976331,
+        "downloads_pct": 28.2,
+        "likes_delta": 2,
+        "likes_pct": 25.0
+      },
+      {
+        "id": "HuggingFaceFW/fineweb-2",
+        "downloads": 491442,
+        "likes": 1262,
+        "downloads_delta": 107387,
+        "downloads_pct": 28.0,
+        "likes_delta": 182,
+        "likes_pct": 16.9
+      },
+      {
+        "id": "hf-doc-build/doc-build-dev",
+        "downloads": 5892533,
+        "likes": 18,
+        "downloads_delta": 1193862,
         "downloads_pct": 25.4,
         "likes_delta": 0,
         "likes_pct": 0.0
       },
       {
-        "id": "hf-doc-build/doc-build-dev",
-        "downloads": 5672715,
-        "likes": 18,
-        "downloads_delta": 971817,
+        "id": "Benjy/typed_digital_signatures",
+        "downloads": 3487615,
+        "likes": 11,
+        "downloads_delta": 598396,
         "downloads_pct": 20.7,
-        "likes_delta": 1,
-        "likes_pct": 5.9
+        "likes_delta": 2,
+        "likes_pct": 22.2
       },
       {
         "id": "Anthropic/hh-rlhf",
-        "downloads": 86260,
-        "likes": 2251,
-        "downloads_delta": 14687,
-        "downloads_pct": 20.5,
-        "likes_delta": 199,
-        "likes_pct": 9.7
-      },
-      {
-        "id": "bigcode/the-stack",
-        "downloads": 11994,
-        "likes": 1112,
-        "downloads_delta": 1988,
-        "downloads_pct": 19.9,
-        "likes_delta": 3,
-        "likes_pct": 0.3
-      },
-      {
-        "id": "Benjy/typed_digital_signatures",
-        "downloads": 3386402,
-        "likes": 10,
-        "downloads_delta": 515267,
-        "downloads_pct": 17.9,
-        "likes_delta": 1,
-        "likes_pct": 11.1
-      },
-      {
-        "id": "tatsu-lab/alpaca",
-        "downloads": 167687,
-        "likes": 1030,
-        "downloads_delta": 25390,
-        "downloads_pct": 17.8,
-        "likes_delta": 2,
-        "likes_pct": 0.2
-      },
-      {
-        "id": "m-a-p/FineFineWeb",
-        "downloads": 5695203,
-        "likes": 173,
-        "downloads_delta": 831866,
-        "downloads_pct": 17.1,
-        "likes_delta": 6,
-        "likes_pct": 3.6
+        "downloads": 86822,
+        "likes": 2252,
+        "downloads_delta": 14269,
+        "downloads_pct": 19.7,
+        "likes_delta": 168,
+        "likes_pct": 8.1
       },
       {
         "id": "HuggingFaceFW/fineweb-edu",
-        "downloads": 802193,
+        "downloads": 815743,
         "likes": 1540,
-        "downloads_delta": 114107,
-        "downloads_pct": 16.6,
+        "downloads_delta": 133587,
+        "downloads_pct": 19.6,
         "likes_delta": -2,
         "likes_pct": -0.1
       },
       {
-        "id": "bones-studio/seed",
-        "downloads": 24561,
-        "likes": 1182,
-        "downloads_delta": 3032,
-        "downloads_pct": 14.1,
-        "likes_delta": 181,
-        "likes_pct": 18.1
-      },
-      {
-        "id": "FreedomIntelligence/medical-o1-reasoning-SFT",
-        "downloads": 27222,
-        "likes": 1192,
-        "downloads_delta": 3340,
-        "downloads_pct": 14.0,
+        "id": "Ato295/bnp-feed",
+        "downloads": 76388,
+        "likes": 1,
+        "downloads_delta": 12286,
+        "downloads_pct": 19.2,
         "likes_delta": 0,
         "likes_pct": 0.0
+      },
+      {
+        "id": "bigcode/the-stack",
+        "downloads": 11996,
+        "likes": 1113,
+        "downloads_delta": 1905,
+        "downloads_pct": 18.9,
+        "likes_delta": 3,
+        "likes_pct": 0.3
+      },
+      {
+        "id": "bones-studio/seed",
+        "downloads": 24606,
+        "likes": 1183,
+        "downloads_delta": 3429,
+        "downloads_pct": 16.2,
+        "likes_delta": 177,
+        "likes_pct": 17.6
+      },
+      {
+        "id": "tatsu-lab/alpaca",
+        "downloads": 166322,
+        "likes": 1030,
+        "downloads_delta": 23230,
+        "downloads_pct": 16.2,
+        "likes_delta": 1,
+        "likes_pct": 0.1
+      },
+      {
+        "id": "markov-ai/cad-1000-hours",
+        "downloads": 99325,
+        "likes": 1145,
+        "downloads_delta": 13551,
+        "downloads_pct": 15.8,
+        "likes_delta": 134,
+        "likes_pct": 13.3
+      },
+      {
+        "id": "m-a-p/FineFineWeb",
+        "downloads": 5858912,
+        "likes": 180,
+        "downloads_delta": 731422,
+        "downloads_pct": 14.3,
+        "likes_delta": 12,
+        "likes_pct": 7.1
       }
     ],
     "entered": [
-      "0xKai/mirador-archive-core0",
+      "57xj5SHr/Tui9DGhp",
+      "Amin1600/Web_Scraper_Data",
+      "ApplePiesFromScratch/promote-to-primitive-physics-examples",
+      "Droomon/e7-preview",
       "Falcon79epok/symbion-multi-ohlcv",
-      "JacobLinCool/TEA-ASR-Synthetic-Speech",
-      "Jakov/bajs-zagreb-raw",
-      "LittleYang0531/NVC-train-129",
-      "Malavnaik/dublin-bikes-weather-raw",
-      "PennePonne/rowpack",
-      "SIQA/TrainSet",
+      "JoTalbot/octopus-eternal",
+      "MatchaForge/UnicEdit-10M",
+      "Network72/poga-pro-2026-ai-benchmarks",
+      "Pendrokar/TTS_Arena",
+      "PhillyWeatherGuy/baroclinic-hrrr-data",
+      "SZLHOLDINGS/wink-observatory-data",
       "Salesforce/GiftEvalPretrain",
-      "StevenZhou0825/Weibo-dataset-0002",
-      "Syed110-3/karachi-aqi-predictor",
-      "ToolathlonBot/Annoy-PyEdu-Rs-Raw",
-      "abigailhaddad/dod-daily-contracts",
-      "alexeysakhalin/NeuroCorpus-Cellularis-1.47T-Atlas",
-      "appendpage/ledger",
-      "asmaa10000/sanaa-social-staging",
-      "commusim-hf/SIUA",
+      "agents-course/unit4-students-scores",
+      "aisbergpublicorganization/telegram-news-ua-dataset",
+      "anzahorodnii/sci-archive1",
       "cstr/crispasr-kaggle-progress",
-      "dauvannam321/fineweb-vi-single-file-html",
       "disguisequence/mediaatlas-hydrus-originals-22",
-      "fixerror276/mixhtic",
-      "movielogline/trade",
-      "neronreal/downloads",
-      "nielsr/pwc-x-queue",
-      "podolinsky/pi05-libero-x-level123-features",
-      "prasaduser/webtoepub-library",
-      "rizeru/d2oracle-data",
+      "dlthub/none2c716c531c4f4d5ca5cbe61333caf247",
+      "dlthub/none39d6f6674058da93e144007086da7236",
+      "dlthub/nonecbb22f06e3aeb57ef124946d858abf75",
+      "ductri2000/winmng-storage",
+      "hf-intelligence-index/forecast-demand-r788b1a03",
+      "invi-bhagyesh/log",
+      "kevrsztorm/fitmitkev-bilder",
+      "kickdatabase/kicklog",
+      "madonchik123/openfive-replays",
+      "numly/engageai-regression-results",
+      "nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
+      "ryry99/meyo-assets-hf",
       "secemp9/arxiv-complete",
-      "tlidzhiev/solar-farside-magnetograms",
+      "shinegishuud/domogt-tsergiin-togooch",
       "voidash/ocr-lake",
-      "volvox99/reels",
       "wegrthj/e94fjt-qi9l-raw"
     ],
     "exited": [
-      "57xj5SHr/Tui9DGhp",
-      "Ato295/bnp-feed",
-      "BrainCoTech/BrainCo-Teleop-RevoTron",
-      "Flotak/trading-data",
-      "Longfortpro/opra-gamma-snapshots",
-      "Onkar1809/maharashtra-gr-dataset",
-      "OperyaAI/FinancialVoiceArchive",
+      "0ppxnhximxr/train-status",
+      "Aisarab/haick26-vlm-token-pruning",
+      "JiaJinrang/PanoWorld",
+      "KeremTT/ai-tech-virality-20d",
+      "KeremTT/global-internet-censorship-20d",
+      "KeremTT/virtual-game-economies-20d",
+      "NamHue/pt1c-trang-thai",
+      "Olannnn/bogor-headlight-overlays",
       "Osamap3/PSP_ph",
-      "PhillyWeatherGuy/baroclinic-rrfs-data",
-      "ScaleAI/cooperation-bench",
+      "Pragya-AI/PragyaVLA-Dataset",
+      "Robeedau/airlens-live",
+      "Simzy/wan22-clip-bucket",
       "XiaomiMiMo/MiMo-V2.6-RL-oss",
-      "abetco/odds-history-archive",
+      "agents-course/certificates",
       "allenai/objaverse",
-      "ansingh1214/feature-dissection",
-      "arabyan/god-brain-status",
       "axisrobotics/Franka-Datasets-v2",
-      "bkpfree/bkpfree",
-      "ccl4u/hermes-system-monitor-v2",
-      "disguisequence/mediaatlas-hydrus-originals-18",
-      "dlongfx01/bingface",
-      "gwcfc/gwcfc-models",
-      "hongcoding/outline-rungs",
-      "infope/robocasa",
-      "jaeikkim/jake-server-migration-artifacts-20261216",
-      "jaynes-studio/movie2",
+      "baniguru/speech_data_recordings",
+      "banned-historical-archives/banned-historical-archives",
+      "bl9cksheep/TouchAtlas",
+      "danny2507/code-authority-steering-results",
+      "dinhquocfx/bingface",
+      "gwcfc/gwcfc-models-3",
+      "hofighterwilliam4284800/hydrosphere",
+      "infomypanion/bt-voice",
+      "kevinkoh578795/mamba",
+      "khanhho5543/seismic",
       "kickdatabase/kickDB",
-      "lordx555/all",
-      "luhr/MSC-mobilebench-boards",
-      "nuveee/reels-panel-media",
-      "pliny-the-prompter/g0dm0d3",
-      "ryry99/meyo-assets-hf",
-      "tensorlink-dev/cascade-testnet-mirror"
+      "linhtran94846/marina",
+      "mistrtoothless/jlw-api",
+      "numix/meteoai-aifs-ens-pyrenees",
+      "siyar-alanbiya/siyar-alanbiya-audio",
+      "teamsleeping/OK-100K",
+      "tohayedee20102/dawn"
     ],
     "totals": {
-      "tracked": 56,
-      "rising": 50,
-      "falling": 6,
-      "downloads_now": 94978669,
-      "downloads_before": 76529887,
-      "downloads_pct": 24.1
+      "tracked": 55,
+      "rising": 48,
+      "falling": 7,
+      "downloads_now": 95856553,
+      "downloads_before": 75794003,
+      "downloads_pct": 26.5
     }
   }
 }
